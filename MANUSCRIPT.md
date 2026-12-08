@@ -46,6 +46,37 @@ Python thường phát huy thế mạnh ở phần điều phối. Ví dụ mộ
 
 **Bài tự thử.** Ba ví dụ dưới đây đều in 70000. Đừng bấm giờ một lần rồi xếp hạng Python, Java và JavaScript: lần chạy có thể chủ yếu đo thời gian khởi động interpreter hoặc JVM. Để so thuật toán, dùng dữ liệu đại diện, đo phần tính riêng và thời gian toàn lệnh riêng, lặp nhiều lần, giữ điều kiện giống nhau.
 
+### Python phổ biến đến đâu? Ba thước đo, ba câu trả lời
+
+*Số liệu chốt ngày 08/12/2026. Mỗi nguồn đo một nhóm khác nhau. Không lấy trung bình hoặc ghép các số dưới đây thành thị phần toàn cầu.*
+
+#### Tỷ lệ dùng Python trong khảo sát Stack Overflow
+
+~~~mermaid
+xychart-beta
+    title "Người trả lời cho biết đã dùng Python, 2017–2026"
+    x-axis ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+    y-axis "% người trả lời câu hỏi" 0 --> 70
+    line [31.7, 38.8, 41.7, 44.1, 48.2, 48.1, 49.3, 51.0, 57.9, 58.0]
+~~~
+
+| Năm | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Dùng Python | 31,7% | 38,8% | 41,7% | 44,1% | 48,2% | 48,1% | 49,3% | 51,0% | 57,9% | 58,0% |
+
+Trong [chuỗi số liệu Stack Overflow 2017–2026](https://survey.stackoverflow.co/2026/technology/data/languages-timeseries), Python tăng **26,3 điểm phần trăm** từ 2017 đến 2026. Tăng mạnh nhất trong hai năm gần đây là **2024 → 2025 (+6,9 điểm)**, rồi gần như đi ngang **2025 → 2026 (+0,1 điểm)**. Đây là các lần khảo sát khác nhau, không theo dõi cùng một nhóm người qua thời gian.
+
+Năm 2026, **8.184/14.099** người trả lời câu hỏi cho biết đã dùng Python, xếp **#4** sau JavaScript (62,0%), SQL (58,4%) và HTML/CSS (58,2%). TypeScript ở 43,8%, Java 27,6%, C++ 24,3%, C 21,8% và Rust 18,0%. Câu hỏi cho chọn nhiều đáp án, nên các tỷ lệ không cộng thành 100%, cũng không phải tỷ lệ trên toàn bộ lập trình viên thế giới. [Bảng dữ liệu 2026](https://survey.stackoverflow.co/2026/technology/data/languages).
+
+#### Vị trí của Python trong hai bảng xếp hạng
+
+| Nguồn | Python thay đổi hạng thế nào? | Nguồn đo gì? |
+|---|---|---|
+| GitHub Octoverse | **#3** năm [2018](https://github.blog/news-insights/octoverse/the-state-of-the-octoverse-machine-learning/) → **#1** năm [2024](https://github.blog/jp/2024-12-17-octoverse-2024/) → **#2** năm 2025 và 2026. Năm 2026: TypeScript #1, Python #2, JavaScript #3. | Theo [phương pháp Octoverse 2026](https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/#methodology), GitHub đếm tài khoản có hoạt động theo ngôn ngữ chính của repo; một tài khoản có thể tính ở nhiều ngôn ngữ. Không đếm số dòng mã. Phạm vi và kỳ đo của báo cáo có thay đổi qua các năm. |
+| [TIOBE](https://www.tiobe.com/tiobe-index/) | Hạng trung bình 12 tháng: **#20** (2001) → **#8** (2006) → **#7** (2011) → **#5** (2016) → **#2** (2021) → **#1** (2026). Riêng tháng 12/2026: **#1**, điểm chỉ số **22,49%**, giảm **1,15 điểm phần trăm** so với tháng 12/2025. | Chỉ số phổ biến dựa trên tín hiệu từ công cụ tìm kiếm và các trang web. Điểm 22,49% không phải tỷ lệ người dùng Python hay tỷ lệ mã nguồn Python. |
+
+**Cách đọc:** Python từ #1 xuống #2 trên GitHub nhưng lượng tài khoản đóng góp hằng tháng của Python vẫn tăng thêm **3,23 triệu** từ tháng 9/2025 đến tháng 9/2026. TypeScript tăng nhiều hơn, **3,62 triệu**. Một ngôn ngữ có thể tăng về số người tham gia nhưng giảm về thứ hạng nếu đối thủ tăng nhanh hơn. [Octoverse 2026](https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/#language-choice-has-new-influence).
+
 ### Một bài toán, ba ngôn ngữ
 
 Bài toán: lọc số tiền dương và cộng lại. Số mẫu là VND nguyên nhỏ; ba ví dụ đều phải in 70000. Khác cú pháp, cùng thuật toán: duyệt từng phần tử, kiểm tra điều kiện, cập nhật tổng. Ban đầu cứ viết vòng lặp; khi hiểu rõ hãy thử comprehension, stream hay reduce.
