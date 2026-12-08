@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Đọc một lỗi từ dưới lên</title><desc id="d">Bảo toàn thông tin để sửa đúng chỗ. 01  Triệu chứng. ValueError. Đọc loại lỗi trước. 02  Vị trí. parse_count, dòng 7. Tìm khung thuộc mã mình. 03  Xử lý. Báo lỗi có số dòng. Giữ nguyên nguyên nhân</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#54718b"/></marker></defs>
+<rect width="960" height="420" rx="22" fill="#eff6fa"/>
+<text x="42" y="69" fill="#16324c" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="42">Đọc một lỗi từ dưới lên</text>
+<text x="44" y="109" fill="#33526c" font-family="Segoe UI, Arial, sans-serif" font-size="24">Bảo toàn thông tin để sửa đúng chỗ</text><path d="M318 258h19" stroke="#54718b" stroke-width="3" marker-end="url(#arrow)"/><rect x="42" y="153" width="276" height="190" rx="16" fill="white" stroke="#cfdee8" stroke-width="2"/>
+<rect x="57" y="173" width="246" height="42" rx="10" fill="#174c71"/>
+<g fill="#193951" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<text x="180" y="201" fill="white" font-weight="700" font-size="20">01  Triệu chứng</text>
+<text x="180" y="260" font-size="19" font-weight="600">ValueError</text>
+<text x="180" y="299" font-size="17">Đọc loại lỗi trước</text></g><path d="M618 258h19" stroke="#54718b" stroke-width="3" marker-end="url(#arrow)"/><rect x="342" y="153" width="276" height="190" rx="16" fill="white" stroke="#cfdee8" stroke-width="2"/>
+<rect x="357" y="173" width="246" height="42" rx="10" fill="#186b60"/>
+<g fill="#193951" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<text x="480" y="201" fill="white" font-weight="700" font-size="20">02  Vị trí</text>
+<text x="480" y="260" font-size="19" font-weight="600">parse_count, dòng 7</text>
+<text x="480" y="299" font-size="17">Tìm khung thuộc mã mình</text></g><rect x="642" y="153" width="276" height="190" rx="16" fill="white" stroke="#cfdee8" stroke-width="2"/>
+<rect x="657" y="173" width="246" height="42" rx="10" fill="#873b27"/>
+<g fill="#193951" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<text x="780" y="201" fill="white" font-weight="700" font-size="20">03  Xử lý</text>
+<text x="780" y="260" font-size="19" font-weight="600">Báo lỗi có số dòng</text>
+<text x="780" y="299" font-size="17">Giữ nguyên nguyên nhân</text></g><text x="43" y="385" fill="#456077" font-family="Segoe UI, Arial, sans-serif" font-size="17">Lập trình Python · Từ cơ bản đến thực chiến</text></svg>
