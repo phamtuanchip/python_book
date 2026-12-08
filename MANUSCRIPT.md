@@ -8,7 +8,7 @@ Thứ Hai, Lan nhận hai tệp CSV từ một cửa hàng. Một tệp có ti�
 
 Cuốn sách dành cho người mới và lập trình viên chuyển từ Java hoặc JavaScript. Nếu đã viết ứng dụng, có thể đi thẳng tới chương 14 rồi quay lại các chương giải thích từng quyết định. Mã chạy ngoại tuyến và chỉ dùng thư viện chuẩn.
 
-**Mục lục:** 00 Bắt đầu và so sánh ngôn ngữ · 01 Môi trường · 02 Kiểu và tiền · 03 Cấu trúc dữ liệu · 04 Vòng lặp · 05 Hàm · 06 Mô-đun và lớp dữ liệu · 07 CSV/JSON · 08 Ngoại lệ · 09 Iterator và composition · 10 Kiểm thử · 11 SQLite · 12 CLI, packaging và API · 13 Đồng thời và hiệu năng · 14 Dự án Sổ nhỏ · 15 Vận hành và AI · Phụ lục lời giải.
+**Mục lục:** 00 Lịch sử, tốc độ và so sánh ngôn ngữ · 01 Môi trường · 02 Kiểu và tiền · 03 Cấu trúc dữ liệu · 04 Vòng lặp · 05 Hàm · 06 Mô-đun và lớp dữ liệu · 07 CSV/JSON · 08 Ngoại lệ · 09 Iterator và composition · 10 Kiểm thử · 11 SQLite · 12 CLI, packaging và API · 13 Đồng thời và hiệu năng · 14 Dự án Sổ nhỏ · 15 Vận hành và AI · Phụ lục lời giải.
 
 
 ## Chương 00. Trước khi viết dòng đầu tiên
@@ -18,6 +18,33 @@ Bạn không cần học thuộc cú pháp. Hãy nhìn bốn bước: nhận d�
 ![Từ file .py qua trình thông dịch tới kết quả](images/first-run.svg)
 
 **Terminal** là nơi gõ lệnh như `python code/ch01.py`. **Editor** là nơi viết và lưu source. **Interpreter** là chương trình đọc và thực thi Python. Nếu terminal báo không tìm được file, kiểm tra thư mục hiện tại trước (`Get-Location` hoặc `pwd`). Nếu bắt đầu thấy dấu `>>>`, bạn đã vào phiên tương tác Python; thử `2 + 3`, sau đó gõ `exit()` để trở về terminal. Đừng gõ lệnh PowerShell sau dấu `>>>`.
+
+### Python ra đời để làm gì?
+
+Cuối năm 1989, Guido van Rossum bắt đầu viết Python khi làm việc tại CWI ở Hà Lan. Ông đã làm với ngôn ngữ ABC và muốn có một ngôn ngữ thuận tiện để viết công cụ cho hệ điều hành phân tán Amoeba. Tháng 2/1991, ông đưa Python lên Usenet. Tên gọi đến từ chương trình hài Monty Python, không phải con trăn. [Lời kể của Guido trong Python FAQ](https://docs.python.org/3/faq/general.html#why-was-python-created-in-the-first-place).
+
+| Mốc | Điều đáng nhớ với người học |
+|---|---|
+| **1989–1991: từ công cụ nội bộ đến mã công khai** | Nhu cầu ban đầu là diễn đạt công việc tự động hóa rõ ràng, không phải xây ngôn ngữ riêng cho AI. |
+| **2008: Python 3.0** | Chấp nhận thay đổi không tương thích để sửa thiết kế cũ. Ví dụ dễ thấy: `print()` là hàm và văn bản `str` được phân biệt với dữ liệu nhị phân `bytes`. [Ghi chú Python 3.0](https://docs.python.org/3/whatsnew/3.0.html). |
+| **2020: Python 2 hết hỗ trợ** | Python 2 và 3 đã tồn tại song song nhiều năm. Nếu thấy bài hướng dẫn còn `print "hello"`, đừng dùng nó để cài môi trường mới. [Python Software Foundation: Sunsetting Python 2](https://www.python.org/doc/sunset-python-2/). |
+| **Từ Python 3.9: nhịp phát hành hằng năm** | Theo [PEP 602](https://peps.python.org/pep-0602/), bản tính năng của CPython ra khoảng mỗi năm. Bản vá và vòng đời hỗ trợ là chuyện khác. Không nhất thiết nâng phiên bản ngay khi có bản mới: hãy kiểm tương thích thư viện và chạy test. |
+| **2022: CPython 3.11** | Interpreter có thêm cơ chế chuyên biệt hóa một số lệnh khi đủ thông tin lúc chạy. Nhóm CPython báo trung bình nhanh hơn 25% so với 3.10 trên bộ pyperformance, với bản build GCC trên Ubuntu Linux. Con số này không dự đoán tốc độ của ứng dụng riêng. [Faster CPython](https://docs.python.org/3.11/whatsnew/3.11.html#faster-cpython). |
+
+**Python và CPython khác gì?** Python là ngôn ngữ và các quy tắc mà mã phải tuân theo. CPython là một hiện thực của ngôn ngữ, cũng là trình thông dịch ta dùng trong sách. Nâng CPython có thể làm cùng đoạn mã chạy nhanh hơn mà không đổi cú pháp. Khi thấy bài viết nói “Python nhanh hơn”, hãy hỏi họ đang nói về ngôn ngữ, trình thông dịch hay thư viện cụ thể.
+
+### Tốc độ nào đang được nói tới?
+
+| Câu hỏi | Cách đo | Ví dụ với Sổ nhỏ |
+|---|---|---|
+| **Ngôn ngữ thay đổi nhanh không?** | Xem nhịp bản tính năng, hỗ trợ và các thay đổi không tương thích. | Quy định hỗ trợ Python 3.11 trở lên; thử bản mới trong môi trường riêng trước khi đổi môi trường của cả nhóm. |
+| **Cộng đồng và hệ sinh thái phát triển nhanh không?** | Xem hoạt động trên một nền tảng và mốc thời gian cụ thể; nhìn cả sức khỏe của thư viện mình cần. | GitHub ghi nhận Python vượt JavaScript trong báo cáo 2024, còn TypeScript vượt cả hai theo thước đo contributors của GitHub vào tháng 8/2025. Đây là hai lát cắt lịch sử, không phải bảng xếp hạng mọi nơi hay tiêu chí tuyển dụng. [GitHub 2024](https://github.blog/developer-skills/githubs-top-blog-posts-of-2024/), [GitHub 2025](https://github.blog/ai-and-ml/github-copilot/why-ai-is-pushing-developers-toward-typed-languages/). |
+| **Kỹ sư viết tính năng nhanh không?** | Đo từ lúc nhận yêu cầu đến lúc có bản chạy đúng, gồm sửa lỗi, review và test. | Python có sẵn CSV, JSON và SQLite, nên Lan thử được luồng nhập trước khi dựng máy chủ. Nếu đội đã có dịch vụ Java với quyền truy cập và quy trình triển khai sẵn, thêm việc vào dịch vụ đó có thể nhanh hơn mở một dịch vụ Python. |
+| **Người dùng chờ lâu không?** | Đo thời gian, bộ nhớ và tải với cùng dữ liệu, máy, phiên bản và điều kiện chạy. | Nếu đọc đĩa hay ghi SQLite chiếm phần lớn thời gian, đổi ngôn ngữ có thể không giúp. Nếu profile cho thấy một vòng lặp thuần Python chiếm hầu hết CPU, lúc đó mới thử sửa thuật toán, dùng thư viện native hoặc chuyển đúng phần nóng. |
+
+Python thường phát huy thế mạnh ở phần điều phối. Ví dụ một kỹ sư gọi phép toán tensor bằng Python, còn PyTorch giao nhiều phép tính nặng cho mã C++. GPU cũng không tự xử lý vòng lặp Python; nó chạy kernel mà thư viện gọi. Chi phí gọi quá nhiều phép toán nhỏ, chuyển dữ liệu giữa CPU và GPU, hoặc chờ đồng bộ vẫn cần đo. [PyTorch: Python và C++ frontend](https://docs.pytorch.org/cppdocs/frontend.html).
+
+**Bài tự thử.** Ba ví dụ dưới đây đều in 70000. Đừng bấm giờ một lần rồi xếp hạng Python, Java và JavaScript: lần chạy có thể chủ yếu đo thời gian khởi động interpreter hoặc JVM. Để so thuật toán, dùng dữ liệu đại diện, đo phần tính riêng và thời gian toàn lệnh riêng, lặp nhiều lần, giữ điều kiện giống nhau.
 
 ### Một bài toán, ba ngôn ngữ
 
@@ -468,6 +495,30 @@ Khi đọc `code/so_nho.py`, theo thứ tự `parse_csv → import_sales → rep
 6. Tăng tải chỉ khi đo được số lần nhập, p95 thời gian xử lý, lỗi đầu vào và thời gian khôi phục. So sánh trước/sau bằng cùng kích thước, phiên bản và máy.
 
 **Bài tập 15.** Chuẩn bị checklist release. Nếu AI báo chạy test nhưng không có log chạy, ghi nhận trạng thái gì?
+
+### Vì sao trợ lý AI lại sinh Python để làm việc?
+
+Lan hỏi: “Tháng 12 có bao nhiêu giao dịch và tổng bao nhiêu?”. Với ba dòng, có thể cộng tay. Với vài nghìn dòng, để mô hình tự đoán tổng từ văn bản thì khó kiểm tra lại. Nếu được cung cấp công cụ thực thi, trợ lý có thể viết chương trình nhỏ để đọc dữ liệu, chạy phép tính, xem kết quả rồi giải thích. Chẳng hạn, [OpenAI mô tả](https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt) một số tác vụ phân tích của ChatGPT dùng Python trong môi trường thực thi riêng. Không phải tác vụ nào cũng chạy mã, và một đoạn code hiện trong chat chưa phải bằng chứng rằng nó đã chạy.
+
+~~~text
+Yêu cầu và tiêu chí kiểm tra
+  → mô hình đề xuất mã hoặc chọn một lệnh có sẵn
+  → công cụ được cấp quyền chạy với dữ liệu đã chọn
+  → trả stdout / lỗi / tệp kết quả
+  → đối chiếu với ca đã biết rồi mới báo kết quả
+~~~
+
+Ba phần có vai trò khác nhau:
+
+1. **Mô hình** chọn cách làm và có thể tạo văn bản mã nguồn. Nó có thể hiểu sai tên cột, dấu phân cách hoặc đơn vị tiền.
+2. **Môi trường thực thi** mới là thứ thực sự đọc file, chạy phép cộng và trả mã thoát. Nếu không có interpreter hoặc không được cấp quyền đọc dữ liệu, trợ lý chỉ có thể đề xuất, không thể báo đã xác minh.
+3. **Kiểm chứng** kết nối kết quả với yêu cầu. Chương trình có thể chạy thành công mà vẫn tính nhầm tháng. So với mẫu đã có đáp án và kiểm các trường hợp biên.
+
+**Vì sao là Python?** Môi trường có thể chuẩn bị sẵn interpreter và các thư viện đọc CSV/JSON, xử lý bảng, dựng biểu đồ. Một script ngắn đủ cho nhiều việc: lọc cột, tính tổng, tạo bản báo cáo. Mã và kết quả có thể lưu lại để người khác chạy lại khi dữ liệu đổi. Đó là lý do thực dụng, không phải bằng chứng rằng mọi mô hình được viết bằng Python, mọi AI buộc dùng Python, hay Python chạy nhanh nhất. Nếu công việc là tổng hợp trực tiếp trong database, dùng câu truy vấn SQL được cấp quyền đọc thường hợp hơn. Với giao diện trình duyệt, dùng JavaScript/TypeScript. Với repo Java, ưu tiên test và công cụ có sẵn của repo.
+
+**Thử ngay với dự án trong sách.** Đề nghị trợ lý: “Chỉ dùng CSV mẫu của repo và một database tạm mới. Chạy luồng ở chương 14, cho biết báo cáo tháng 12 và dẫn lại lệnh, mã thoát, trường `count` và `total_vnd`. Không sửa repo.” Ta biết trước tiêu chí: `count = 2`, `total_vnd = 70000`; nhập lại vẫn ra cùng tổng. Nếu mục tiêu chỉ là lấy báo cáo thì gọi CLI đã kiểm thử thường tốt hơn sinh trình nhập mới. Khi trợ lý buộc viết script, hãy lưu script cùng lệnh chạy để tái lập kết quả.
+
+**Quyền chạy phải đến từ hệ thống, không đến từ đoạn mã AI viết.** Cho đọc đúng fixture, chỉ ghi thư mục tạm, không cấp credential hoặc quyền mạng không cần thiết. Coi văn bản đọc từ file là dữ liệu, không xem là chỉ thị. Việc gửi ra ngoài, đụng dữ liệu thật hoặc deploy nên có bước phê duyệt riêng. Nếu không thấy đầu ra chạy thật, ghi “chưa chạy” thay vì dùng lời giải thích để thay log.
 
 ## Phụ lục A. Lời giải gợi ý
 
