@@ -2,7 +2,7 @@
 
 Giáo trình tiếng Việt cho người mới và lập trình viên chuyển ngôn ngữ. Bạn theo Lan xây **Sổ nhỏ**, chương trình nhập CSV, chống nhập trùng và lập báo cáo tháng bằng SQLite.
 
-**[Đọc sách từ đầu →](MANUSCRIPT.md)**
+**[Đọc bản HTML](https://phamtuanchip.github.io/python_book/) · [Tải PDF](docs/lap-trinh-python.pdf) · [Xem Markdown](MANUSCRIPT.md)**
 
 ![Kiến trúc Sổ nhỏ](images/architecture.svg)
 
@@ -35,4 +35,13 @@ Trên Windows nếu lệnh `python` không đúng, dùng `py -3`; trên macOS/Li
 
 Khi sửa ví dụ, cập nhật đồng thời khối mã trong sách và file tương ứng; trình verify bắt lệch giữa bản in và mã Python. Ví dụ Java và JavaScript ở chương 00 có thể chạy riêng với JDK và Node.js, không phải phụ thuộc khi học Python. Dự án mẫu là CLI cục bộ, không phải hệ thống kế toán hoặc dịch vụ web.
 
-**Tình trạng:** Bản đọc và thực hành 0.1. Không có PDF, EPUB hay GitHub Pages trong lần phát hành này.
+## Dựng lại HTML và PDF
+
+HTML/PDF lấy từ `MANUSCRIPT.md`. Hình và biểu đồ được nhúng vào HTML, không cần thư viện JavaScript từ xa. GitHub Pages phục vụ thư mục `docs` trên `main`.
+
+~~~bash
+python -m pip install Markdown==3.11
+python tools/build_book.py --pdf
+~~~
+
+Tùy chọn `--pdf` dùng Edge hoặc Chromium/Chrome để in A4. Có thể chỉ định `--browser` nếu không tìm thấy. Không truyền `--pdf` nếu chỉ muốn dựng HTML. Sau khi sửa nội dung, sinh lại cả hai và kiểm tra trước khi commit thư mục `docs`.
