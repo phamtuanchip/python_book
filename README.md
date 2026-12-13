@@ -83,6 +83,7 @@ Repo có agent Claude Code `tac-gia-sach-python` (`.claude/agents/`) và skill `
 
 - [x] v0.1 (12/2026): 16 chương ngắn, một file Markdown.
 - [x] v0.2.0: viết lại toàn bộ thành 30 chương, lời tựa và 6 trang mở đầu phần, theo lối kể chuyện, cho Python 3.15; mọi ví dụ chạy thật, có output đã lưu; HTML + PDF.
+- [x] v0.2.1: sửa chữ `<tmp>` bị nuốt trong thông báo lỗi ở Chương 8.
 - [ ] Rà soát số liệu, mốc thời gian ở Chương 1 và Phần 5 với nguồn gốc trước mỗi lần phát hành lớn.
 - [ ] Chạy lại phần free-threading/JIT trên bản build có hỗ trợ (`python3.15t`, bản có JIT).
 - [ ] EPUB.

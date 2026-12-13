@@ -159,7 +159,7 @@ Hãy nhớ bước 3 ở mục 1: module được đặt vào `sys.modules` *tr�
 
 Theo dõi phiên bản sai: `chay.py` import `kho`. Python tạo module `kho` rỗng, đưa vào `sys.modules`, bắt đầu chạy `kho.py`. Dòng đầu `from bao_cao import in_bao_cao` làm Python tạm dừng `kho`, chuyển sang chạy `bao_cao.py`. Dòng đầu của nó là `from kho import TON_KHO`. `kho` đã có trong `sys.modules` (nên không lặp vô hạn), nhưng mới chạy được dòng đầu tiên: `TON_KHO` chưa được gán. `ImportError`.
 
-Trên Python 3.15.2 của tác giả, thông báo lỗi gợi ý *consider renaming '<tmp>/kho.py' if it has the same name as a library you intended to import*, một gợi ý lạc hướng trong trường hợp này. Các phiên bản cũ hơn nói thẳng *cannot import name 'TON_KHO' from partially initialized module 'kho' (most likely due to a circular import)*. Dù thông báo nói gì, khi thấy `cannot import name` với một tên bạn chắc chắn có định nghĩa, hãy nghĩ đến import vòng tròn trước tiên, và đọc traceback: nó liệt kê chuỗi `kho.py` → `bao_cao.py` → `kho` rõ ràng.
+Trên Python 3.15.2 của tác giả, thông báo lỗi gợi ý *consider renaming '&lt;tmp&gt;/kho.py' if it has the same name as a library you intended to import*, một gợi ý lạc hướng trong trường hợp này. Các phiên bản cũ hơn nói thẳng *cannot import name 'TON_KHO' from partially initialized module 'kho' (most likely due to a circular import)*. Dù thông báo nói gì, khi thấy `cannot import name` với một tên bạn chắc chắn có định nghĩa, hãy nghĩ đến import vòng tròn trước tiên, và đọc traceback: nó liệt kê chuỗi `kho.py` → `bao_cao.py` → `kho` rõ ràng.
 
 **Ba cách sửa, theo thứ tự ưu tiên ngược:**
 
