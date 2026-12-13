@@ -1,0 +1,40 @@
+Python biên dịch hàm thành code object: code
+co_varnames  : ('dong', 'nguong', 'tong', 'ma', 'tien')
+co_argcount  : 2
+co_consts    : (0,)
+co_stacksize : 4
+số byte trong co_code: 68 (mỗi lệnh 2 byte + ô cache)
+
+  8           RESUME                   0
+
+  9           LOAD_SMALL_INT           0
+              STORE_FAST               2 (tong)
+
+ 10           LOAD_FAST                0 (dong)
+              GET_ITER                 0
+      L1:     FOR_ITER                21 (to L3)
+              UNPACK_SEQUENCE          2
+              STORE_FAST_STORE_FAST   52 (ma, tien)
+
+ 11           LOAD_FAST_BORROW_LOAD_FAST_BORROW 65 (tien, nguong)
+              COMPARE_OP             188 (bool(>=))
+              POP_JUMP_IF_TRUE         3 (to L2)
+              NOT_TAKEN
+              JUMP_BACKWARD           13 (to L1)
+
+ 12   L2:     LOAD_FAST_BORROW_LOAD_FAST_BORROW 36 (tong, tien)
+              BINARY_OP               13 (+=)
+              STORE_FAST               2 (tong)
+              JUMP_BACKWARD           23 (to L1)
+
+ 10   L3:     END_FOR
+              POP_ITER
+
+ 13           LOAD_FAST_BORROW         2 (tong)
+              RETURN_VALUE
+
+tổng số lệnh: 21
+  FOR_ITER         xuất hiện 1 lần
+  UNPACK_SEQUENCE  xuất hiện 1 lần
+  COMPARE_OP       xuất hiện 1 lần
+  BINARY_OP        xuất hiện 1 lần

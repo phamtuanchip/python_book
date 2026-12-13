@@ -1,0 +1,10 @@
+Tên phân phối : tong-hop-doanh-thu 0.1.0
+Backend build : uv_build
+Scripts       : {'tong-hop-doanh-thu': 'tong_hop_doanh_thu.cli:main'}
+EntryPoint    : module='tong_hop_doanh_thu.cli', attr='main'
+Đã nạp       : tong_hop_doanh_thu.cli.main
+--- gọi như lệnh: tong-hop-doanh-thu tong sales.csv --thang 2026-12
+Sách	45000
+Vở, bút	25000
+TỔNG	70000
+--- mã thoát: 0

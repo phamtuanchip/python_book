@@ -1,0 +1,28 @@
+# Trích pyproject.toml của Sổ nhỏ: cấu hình công cụ chất lượng (minh họa Chương 29).
+[dependency-groups]
+dev = ["ruff", "mypy", "pytest", "pytest-cov", "pre-commit"]
+
+[tool.ruff]
+line-length = 100
+# target-version: ruff tự suy ra từ [project] requires-python
+
+[tool.ruff.lint]
+# E/F: pycodestyle + pyflakes; I: isort; B: bugbear; UP: pyupgrade;
+# S: bandit (bảo mật); RUF: luật riêng của ruff.
+select = ["E", "F", "I", "B", "UP", "S", "RUF"]
+ignore = ["S101"]            # cho phép assert trong test
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S"]
+
+[tool.mypy]
+strict = true
+files = ["src"]
+
+[tool.coverage.run]
+branch = true
+source = ["so_nho"]
+
+[tool.pytest.ini_options]
+addopts = "-q --strict-markers"
+testpaths = ["tests"]

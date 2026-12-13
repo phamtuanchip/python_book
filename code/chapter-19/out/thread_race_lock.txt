@@ -1,0 +1,3 @@
+mong đợi           : 1,600,000
+không khóa đúng?   : False | bị mất tiền? True
+có Lock đúng?      : True (1,600,000)

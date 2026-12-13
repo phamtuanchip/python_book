@@ -1,0 +1,19 @@
+1) partial: cố định trước một số đối số
+    lam_tron_nghin(1_249_678) = 1250000
+    bên trong: round () {'ndigits': -3}
+   A001 | A002 | A003
+
+2) reduce: gộp một dãy về một giá trị
+    lãi 1%/tháng sau 12 tháng: x1.1268
+
+3) cache: nhớ kết quả hàm thuần
+    5 lần gọi, tính thật 3 lần | CacheInfo(hits=2, misses=3, maxsize=None, currsize=3)
+    lru_cache(maxsize=2): CacheInfo(hits=1, misses=4, maxsize=2, currsize=2)
+
+4) itemgetter: key nhanh và rõ hơn lambda cho tuple/dict
+    theo (cửa hàng, tiền): [('A002', 5, 25000), ('A003', 17, 30000), ('A001', 17, 45000)]
+
+5) singledispatch: chọn cài đặt theo kiểu của đối số đầu
+    45000 -> 45000
+    '25.000 đ' -> 25000
+    3.5 -> TypeError: không đọc được tiền từ float

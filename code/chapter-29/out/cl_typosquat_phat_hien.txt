@@ -1,0 +1,7 @@
+NumPy            -> OK (trong danh sách tin cậy)
+python_dateutil  -> OK (trong danh sách tin cậy)
+reqeusts         -> NGHI NGỜ: cách 'requests' 1 ký tự — có gõ nhầm không?
+nunpy            -> NGHI NGỜ: cách 'numpy' 1 ký tự — có gõ nhầm không?
+pytest-cov       -> CHƯA BIẾT: cần người duyệt (đọc trang dự án, người bảo trì, ngày tạo)
+urlib3           -> NGHI NGỜ: cách 'urllib3' 1 ký tự — có gõ nhầm không?
+polars           -> CHƯA BIẾT: cần người duyệt (đọc trang dự án, người bảo trì, ngày tạo)

@@ -1,0 +1,12 @@
+z-score cổ điển    ngưỡng 3.0:  69 ngày bị gắn cờ, bắt được lỗi cài sẵn: ['HM05 03/10', 'HM17 14/11']
+z-score bền (MAD)  ngưỡng 3.5: 240 ngày bị gắn cờ, bắt được lỗi cài sẵn: ['HM05 03/10', 'HM17 14/11']
+HM17: độ lệch chuẩn có ngày lỗi 8,2 tr, bỏ ngày lỗi 2,9 tr
+tỉ trọng + MAD     ngưỡng 3.5:   6 ngày bị gắn cờ, bắt được lỗi cài sẵn: ['HM05 03/10', 'HM17 14/11']
+    HM17 14/11  z = +58.5
+    HM05 03/10  z = -8.1
+    HM10 27/09  z = +3.8
+    HM21 23/12  z = -3.7
+    HM16 19/11  z = -3.6
+    HM03 18/10  z = +3.5
+HM17 tháng 12 so với tháng 11, chưa sửa: -10,0%
+HM17 tháng 12 so với tháng 11, đã sửa: +18,1%

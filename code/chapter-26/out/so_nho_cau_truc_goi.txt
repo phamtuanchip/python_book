@@ -1,0 +1,28 @@
+so_nho/
+  README.md                                12 dòng
+  pyproject.toml                           23 dòng
+  src/so_nho/__init__.py                    6 dòng
+  src/so_nho/__main__.py                    4 dòng
+  src/so_nho/api.py                        72 dòng
+  src/so_nho/bao_cao.py                    84 dòng
+  src/so_nho/cli.py                        85 dòng
+  src/so_nho/kho.py                       115 dòng
+  src/so_nho/mo_hinh.py                    28 dòng
+  src/so_nho/nhap_csv.py                   76 dòng
+  tests/conftest.py                        30 dòng
+  tests/test_so_nho_cli_api.py             67 dòng
+  tests/test_so_nho_kho_bao_cao.py         86 dòng
+  tests/test_so_nho_nhap_csv.py            69 dòng
+
+Module -> module trong gói mà nó import:
+  __init__   -> mo_hinh
+  __main__   -> cli
+  api        -> __init__, bao_cao, kho, mo_hinh, nhap_csv
+  bao_cao    -> kho, mo_hinh
+  cli        -> __init__, api, bao_cao, kho, mo_hinh, nhap_csv
+  kho        -> mo_hinh
+  mo_hinh    -> (không)
+  nhap_csv   -> mo_hinh
+
+Thứ tự từ tầng thấp lên cao: mo_hinh < __init__ < kho < nhap_csv < bao_cao < api < cli < __main__
+Quy tắc 'mo_hinh không import ai' được giữ: True

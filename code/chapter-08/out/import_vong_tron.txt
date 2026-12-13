@@ -1,0 +1,6 @@
+* sai: from ... import ... ở đầu cả hai module
+   ImportError: cannot import name 'TON_KHO' from 'kho' (consider renaming '<tmp>/kho.py' if it has the same name as a library you intended to import)
+* đỡ hơn: import module, truy cập thuộc tính lúc gọi
+   tồn kho: {'vở': 40}
+* tốt nhất: tách phần dùng chung ra module thứ ba
+   tồn kho: {'vở': 40}

@@ -1,0 +1,9 @@
+1. for trên lớp chỉ có __getitem__: ['A001', 'A002', 'A003']
+   'in' cũng chạy (quét tuần tự): True
+2. SoCai(3 giao dịch) | len = 3 | sc[-1] = A003
+3. slice: SoCai(2 giao dịch) | reversed: ['A003', 'A002', 'A001']
+4. 'A002' in sc: True | 'Z999' in sc: False
+5. mixin miễn phí: index = 2 | count = 1
+6. tổng: 100000
+7. thiếu phương thức trừu tượng -> không tạo được:
+   Can't instantiate abstract class SoCaiThieu without an implementation for abstract method '__getitem__'

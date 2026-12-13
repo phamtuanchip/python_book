@@ -1,0 +1,4 @@
+Tổng 11 giao dịch: 255,000 đ
+Nhật ký 1: ['mở CH03', 'phiên-CH03: trang 1', 'phiên-CH03: trang 2', 'phiên-CH03: trang 3', 'phiên-CH03: generator kết thúc', 'đóng CH03']
+Giao dịch đầu tiên >= 30.000 đ: GD003
+Nhật ký 2: ['mở CH04', 'phiên-CH04: trang 1', 'phiên-CH04: generator kết thúc', 'đóng CH04']

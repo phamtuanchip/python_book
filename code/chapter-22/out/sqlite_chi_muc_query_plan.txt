@@ -1,0 +1,7 @@
+Kết quả: 119593000
+Chưa có chỉ mục: ['SCAN sales']
+Có chỉ mục     : ['SEARCH sales USING INDEX idx_sales_store_day (store_id=? AND sold_on>? AND sold_on<?)']
+Chỉ mục phủ    : ['SEARCH sales USING COVERING INDEX idx_sales_cover (store_id=? AND sold_on>? AND sold_on<?)']
+Bọc cột bằng substr: ['SEARCH sales USING COVERING INDEX idx_sales_cover (store_id=?)']
+Có chỉ mục nhanh hơn quét bảng ít nhất 10 lần: True
+Chỉ mục phủ không chậm hơn chỉ mục thường quá 2 lần: True

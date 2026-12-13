@@ -1,0 +1,6 @@
+title: "Lập trình Python"
+subtitle: "Từ cơ bản đến chuyên sâu — Python 3.15, bên trong CPython, hiệu năng, đồng thời và Python trong kỷ nguyên AI"
+author: "Tommy Pham"
+language: vi
+version: "0.2.0"
+description: "Học Python từ dòng lệnh đầu tiên đến mô hình dữ liệu, metaprogramming, bên trong CPython, free-threading, asyncio, tối ưu hiệu năng, đóng gói, dịch vụ web, phân tích dữ liệu và cách AI agent viết và chạy code Python an toàn."

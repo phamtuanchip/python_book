@@ -1,0 +1,16 @@
+1. Thành công:
+  [enter] chụp lại 2 tài khoản
+  [exit] commit
+   {'tien_mat': 1070000, 'doanh_thu': 70000}
+2. Lỗi giữa chừng, không nuốt:
+  [enter] chụp lại 2 tài khoản
+  [exit] rollback vì ValueError: dòng 4.812: ngày 31/02
+   ngoại lệ vẫn bay ra ngoài; sổ cái: {'tien_mat': 1070000, 'doanh_thu': 70000}
+3. Lỗi giữa chừng, nuốt lỗi:
+  [enter] chụp lại 2 tài khoản
+  [exit] rollback vì ZeroDivisionError: division by zero
+   chạy tiếp sau with; sổ cái: {'tien_mat': 1070000, 'doanh_thu': 70000}
+4. with tương đương (rút gọn) đoạn sau:
+  [enter] chụp lại 2 tài khoản
+  [exit] commit
+   {'tien_mat': 1070001, 'doanh_thu': 70000}

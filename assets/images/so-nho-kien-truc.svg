@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="t d">
+<title id="t">Kiến trúc gói so_nho 1.0</title>
+<desc id="d">Hai lối vào là CLI so-nho và API WSGI chỉ đọc. Lệnh nhap đi qua nhap_csv để kiểm tra rồi vào kho SQLite trong một transaction. Báo cáo và phát hiện bất thường đọc từ kho. Tầng mo_hinh chứa Sale và các ngoại lệ, dùng chung cho mọi module.</desc>
+<defs>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#54718b"/></marker>
+</defs>
+<rect width="960" height="520" rx="20" fill="#eff6fa"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="40" y="56" fill="#16324c" font-size="32" font-weight="700">Kiến trúc gói so_nho 1.0</text>
+<text x="40" y="88" fill="#33526c" font-size="18">Ghi chỉ qua CLI · đọc qua CLI và API · mọi tầng dùng chung mo_hinh</text>
+
+<!-- Lối vào -->
+<rect x="40" y="120" width="190" height="96" rx="14" fill="#174c71"/>
+<text x="135" y="160" fill="#fff" font-size="20" font-weight="700" text-anchor="middle">cli.py</text>
+<text x="135" y="188" fill="#dcebf5" font-size="15" text-anchor="middle">lệnh so-nho, argparse</text>
+
+<rect x="40" y="250" width="190" height="96" rx="14" fill="#873b27"/>
+<text x="135" y="290" fill="#fff" font-size="20" font-weight="700" text-anchor="middle">api.py</text>
+<text x="135" y="318" fill="#f6e2dc" font-size="15" text-anchor="middle">WSGI, chỉ đọc, 127.0.0.1</text>
+
+<!-- Tầng nghiệp vụ -->
+<rect x="300" y="120" width="210" height="96" rx="14" fill="#fff" stroke="#cfdee8" stroke-width="2"/>
+<text x="405" y="160" fill="#193951" font-size="20" font-weight="700" text-anchor="middle">nhap_csv.py</text>
+<text x="405" y="188" fill="#33526c" font-size="15" text-anchor="middle">header, ngày, tiền, NFC</text>
+
+<rect x="300" y="250" width="210" height="96" rx="14" fill="#fff" stroke="#cfdee8" stroke-width="2"/>
+<text x="405" y="290" fill="#193951" font-size="20" font-weight="700" text-anchor="middle">bao_cao.py</text>
+<text x="405" y="318" fill="#33526c" font-size="15" text-anchor="middle">báo cáo tháng, bất thường</text>
+
+<!-- Kho -->
+<rect x="580" y="120" width="230" height="226" rx="14" fill="#186b60"/>
+<text x="695" y="160" fill="#fff" font-size="20" font-weight="700" text-anchor="middle">kho.py</text>
+<text x="695" y="194" fill="#dff3ef" font-size="15" text-anchor="middle">BEGIN IMMEDIATE … COMMIT</text>
+<text x="695" y="220" fill="#dff3ef" font-size="15" text-anchor="middle">ON CONFLICT DO NOTHING</text>
+<text x="695" y="246" fill="#dff3ef" font-size="15" text-anchor="middle">khóa (store_id, txn_id)</text>
+<text x="695" y="272" fill="#dff3ef" font-size="15" text-anchor="middle">bảng STRICT, user_version</text>
+<text x="695" y="298" fill="#dff3ef" font-size="15" text-anchor="middle">WAL: đọc không chặn ghi</text>
+
+<rect x="850" y="175" width="80" height="116" rx="10" fill="#fff" stroke="#186b60" stroke-width="2"/>
+<text x="890" y="226" fill="#186b60" font-size="15" font-weight="700" text-anchor="middle">SQLite</text>
+<text x="890" y="250" fill="#33526c" font-size="13" text-anchor="middle">1 file</text>
+
+<!-- Mũi tên -->
+<path d="M230 168H296" stroke="#54718b" stroke-width="3" marker-end="url(#m)"/>
+<text x="263" y="158" fill="#54718b" font-size="13" text-anchor="middle">nhap</text>
+<path d="M510 168H576" stroke="#54718b" stroke-width="3" marker-end="url(#m)"/>
+<text x="543" y="158" fill="#54718b" font-size="13" text-anchor="middle">Sale</text>
+<path d="M230 298H296" stroke="#54718b" stroke-width="3" marker-end="url(#m)"/>
+<path d="M200 216L330 250" stroke="#54718b" stroke-width="3" marker-end="url(#m)"/>
+<text x="292" y="226" fill="#54718b" font-size="13">bao-cao</text>
+<path d="M576 298H514" stroke="#54718b" stroke-width="3" marker-end="url(#m)"/>
+<text x="545" y="288" fill="#54718b" font-size="13" text-anchor="middle">dòng</text>
+<path d="M810 233H846" stroke="#54718b" stroke-width="3" marker-end="url(#m)"/>
+
+<!-- Tầng mô hình -->
+<rect x="40" y="390" width="890" height="80" rx="14" fill="#fff" stroke="#9db6c8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="485" y="425" fill="#193951" font-size="20" font-weight="700" text-anchor="middle">mo_hinh.py — Sale (dataclass, slots), InputError, ConflictError</text>
+<text x="485" y="452" fill="#33526c" font-size="15" text-anchor="middle">tầng thấp nhất: không import module nào khác của gói</text>
+<text x="40" y="505" fill="#456077" font-size="14">Lập trình Python · Từ cơ bản đến chuyên sâu · Chương 26</text>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+CSV gốc :  11.6 MiB
+zstd    :   2.2 MiB (nhỏ hơn 5 lần)
+gzip    :   1.9 MiB (nhỏ hơn 6 lần)
+khung zstd ghi kích thước gốc? None
+300_000 dòng, tổng 45_575_195_000 VND; hai cách cùng kết quả: True
+đỉnh bộ nhớ theo luồng: dưới 1 MiB? True
+đỉnh bộ nhớ đọc hết   : ~180 MiB (gấp hơn 100 lần? True)
+zstd nén nhanh hơn gzip ít nhất 2 lần? True

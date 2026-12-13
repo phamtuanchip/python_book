@@ -1,0 +1,9 @@
+Ngày sai (2 cửa hàng):
+   cửa hàng 17: 2 lỗi ['CH17 dòng 2: ngày 2026-02-31']
+   cửa hàng 30: 1 lỗi ['CH30 dòng 2: ngày 2026-02-30']
+Số tiền sai:
+   CH17 dòng 3: số tiền âm -5000
+   CH21 dòng 2: không đọc được '12.000đ'
+split -> ngày: 2 | còn lại: 2
+tổng số lỗi lá: 4
+except ValueError, TypeError: bắt được

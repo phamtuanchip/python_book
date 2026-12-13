@@ -1,0 +1,7 @@
+  [CH01] đã gửi số liệu
+  [tổng hợp] nhận CH01 -> cộng dồn 45,000 đ
+  [CH02] đã gửi số liệu
+  [tổng hợp] nhận CH02 -> cộng dồn 135,000 đ
+  [CH03] đã gửi số liệu
+  [tổng hợp] nhận CH03 -> cộng dồn 270,000 đ
+Số vòng lặp đã chạy ít hơn 20: True

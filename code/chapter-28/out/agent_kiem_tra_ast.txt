@@ -1,0 +1,18 @@
+CHO QUA  | tính tổng (hợp lệ)
+CHẶN     | đọc biến môi trường
+         |   dòng 1: import 'os' không nằm trong danh sách cho phép
+CHẶN     | gọi lệnh hệ thống
+         |   dòng 1: import 'subprocess' không nằm trong danh sách cho phép
+CHẶN     | eval chuỗi
+         |   dòng 1: dùng tên 'eval' bị chặn
+CHẶN     | leo thang qua dunder
+         |   dòng 1: truy cập thuộc tính '__subclasses__' bị chặn
+         |   dòng 1: truy cập thuộc tính '__base__' bị chặn
+         |   dòng 1: truy cập thuộc tính '__class__' bị chặn
+CHẶN     | né bằng getattr
+         |   dòng 1: dùng tên 'getattr' bị chặn
+         |   dòng 1: dùng tên '__builtins__' bị chặn
+CHẶN     | import tương đối
+         |   dòng 1: from '.' import ... không được phép
+CHO QUA  | vòng lặp vô hạn
+CHO QUA  | dunder giấu trong chuỗi

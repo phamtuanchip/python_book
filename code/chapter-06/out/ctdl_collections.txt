@@ -1,0 +1,23 @@
+1) Counter: đếm và lấy top
+   most_common(2): [('vở', 4), ('bút bi', 3)]
+   sau update, thước = 3 | mặt hàng chưa bán (compas) = 0
+
+2) defaultdict: gom nhóm không cần kiểm tra khóa
+   {17: ['A001', 'A003'], 5: ['A002'], 23: ['A004']}
+   namedtuple vừa là tuple vừa có tên trường: GiaoDich(ma='A001', cua_hang=17, tien=45000) True
+
+3) deque(maxlen=3): cửa sổ trượt các giao dịch gần nhất
+   thêm A001: ['A001']
+   thêm A002: ['A001', 'A002']
+   thêm A003: ['A001', 'A002', 'A003']
+   thêm A004: ['A002', 'A003', 'A004']
+   appendleft A000: ['A000', 'A002', 'A003']
+
+4) heapq: lấy k đơn lớn nhất mà không sắp xếp toàn bộ
+   nlargest(2): [GiaoDich(ma='A001', cua_hang=17, tien=45000), GiaoDich(ma='A003', cua_hang=17, tien=30000)]
+
+5) bisect: tra bậc chiết khấu trong list đã sắp xếp (O(log n))
+   đơn    120,000 đ -> chiết khấu 0%
+   đơn    500,000 đ -> chiết khấu 2%
+   đơn  3,400,000 đ -> chiết khấu 5%
+   đơn 25,000,000 đ -> chiết khấu 8%

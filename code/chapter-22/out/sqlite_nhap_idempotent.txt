@@ -1,0 +1,6 @@
+Lần 1 HM01: {'inserted': 3, 'duplicates': 0}
+Lần 2 HM01: {'inserted': 0, 'duplicates': 3}
+HM17      : {'inserted': 1, 'duplicates': 0}
+Xung đột : HM01/A002: đã có ('2026-12-02', 25000), file mới ghi ('2026-12-02', 52000)
+Tháng 12/2026: 3 giao dịch, tổng 190.000 VND
+A004 có bị ghi dở không? 0

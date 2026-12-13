@@ -1,0 +1,26 @@
+1) Chỉ số và cắt lát
+   gio_hang[0]   = vở 96 trang
+   gio_hang[-1]  = SGK Toán 5
+   gio_hang[1:3] = ['bút bi', 'thước kẻ']
+   gio_hang[::-1]= ['SGK Toán 5', 'thước kẻ', 'bút bi', 'vở 96 trang']
+
+2) list thay đổi tại chỗ; phương thức trả về None
+   gio_hang.sort() trả về None | gio_hang = ['SGK Toán 5', 'bút bi', 'thước kẻ', 'vở 96 trang']
+   sau append + gán lát cắt: ['SGK Toán 5', 'bút chì', 'vở 96 trang', 'tẩy']
+
+3) Bí danh: hai tên, một đối tượng
+   cua_lan = ['A001', 'A002', 'A003'] | cua_lan is cua_tu: True
+
+4) Bẫy [[0] * 3] * 3: ba hàng là cùng một list
+   bang_sai  = [[99, 0, 0], [99, 0, 0], [99, 0, 0]]
+   bang_dung = [[99, 0, 0], [0, 0, 0], [0, 0, 0]]
+
+5) Sao chép nông và sâu
+   bản nông thấy 'thước'? True
+   bản sâu thấy 'thước'?  False
+
+6) tuple: bất biến, dùng làm bản ghi và để mở gói
+   A001 ngày 2026-12-01: 45,000 đ
+   TypeError: 'tuple' object does not support item assignment
+   tuple chứa list vẫn đổi được nội dung: ([1, 2, 3], 'x')
+   hash(cap) -> TypeError: unhashable type: 'list'

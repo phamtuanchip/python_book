@@ -1,0 +1,16 @@
+1. sau def, số lần tính annotation: 0
+2. Format.STRING   : {'a': "kieu_dat_tien('a')", 'b': 'CuaHang', 'return': "kieu_dat_tien('ret')"}
+   (dem = 1 )
+3. Format.FORWARDREF: b -> ForwardRef 'CuaHang' | dem = 4
+4. Format.VALUE    : NameError - name 'CuaHang' is not defined
+5. sau khi có CuaHang: {'a': <class 'int'>, 'b': <class '__main__.CuaHang'>, 'return': <class 'int'>}
+   dem = 7 (lần VALUE lỗi ở bước 4 không được lưu đệm)
+   hỏi lại lần nữa: dem = 7 (kết quả đã lưu đệm trong __annotations__)
+6. __annotate__ là: function | CuaHang.__annotations__: {'ma': <class 'int'>, 'ten': <class 'str'>}
+7. Bytecode tạo hàm: annotation đi kèm như một hàm con
+   MAKE_FUNCTION            
+   MAKE_FUNCTION            
+   SET_FUNCTION_ATTRIBUTE   annotate
+   STORE_NAME               f
+8. So với `from __future__ import annotations` (PEP 563):
+   g.__annotations__ = {'x': 'KhongTonTai', 'return': 'int'}

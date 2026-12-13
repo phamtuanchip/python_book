@@ -1,0 +1,18 @@
+tầng văn bản : TextIOWrapper | encoding: utf-8
+tầng đệm     : BufferedReader
+tầng raw     : FileIO
+mở 'rb' trả về: BufferedReader
+mở 'rb', buffering=0: FileIO
+io.DEFAULT_BUFFER_SIZE = 131072
+
+50_000 dòng, 1_838_626 byte
+cách đọc                      lần gọi HĐH  dòng / lần gọi
+không đệm, từng byte            1_838_627            0.03
+nhị phân, đệm 64 B                 28_730            1.74
+nhị phân, đệm 8_192 B                 226          221.24
+nhị phân, đệm 131_072 B                16         3125.00
+văn bản, đệm 64 B                     226          221.24
+văn bản, đệm 131_072 B                226          221.24
+khối giải mã của TextIOWrapper (_CHUNK_SIZE): 8192
+
+sau 'Vở\n': tell() = 5 | số ký tự đã đọc = 3

@@ -1,0 +1,4 @@
+out = -1.715010
+dout/dw = -3.029371  dout/dx = 1.413706  dout/db = 2.019580
+Đạo hàm số: dw = -3.029371  db = 2.019580
+Khớp autograd: True

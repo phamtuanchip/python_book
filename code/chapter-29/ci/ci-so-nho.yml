@@ -1,0 +1,56 @@
+# .github/workflows/ci.yml của package Sổ nhỏ (minh họa Chương 29).
+# Action được ghim theo commit SHA (không theo tag) để chống tag bị dời.
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read          # quyền tối thiểu cho GITHUB_TOKEN
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Cài uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: latest-known
+          require-checksums: true
+
+      - name: Cài Python theo .python-version
+        run: uv python install
+
+      - name: Cài đúng phiên bản trong uv.lock (lỗi nếu lock lệch pyproject)
+        run: uv sync --locked --dev
+
+      - name: Lint + format
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+
+      - name: Kiểm tra kiểu
+        run: uv run mypy src
+
+      - name: Test + coverage (fail nếu dưới 85%)
+        run: uv run pytest --cov=so_nho --cov-report=term-missing --cov-fail-under=85
+
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: latest-known
+          require-checksums: true
+      - name: Quét lỗ hổng đã biết trong dependency đã khóa
+        run: |
+          uv export --format requirements-txt --no-dev --no-emit-project > requirements.txt
+          uvx pip-audit --strict -r requirements.txt

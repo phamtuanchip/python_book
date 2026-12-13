@@ -1,0 +1,5 @@
+python -I            : 36 module đã nạp sẵn
+python -I -S         : 23 module (bỏ site)
+python -I + import csv: thêm 5 module
+site-packages trong sys.path khi có site : True
+site-packages trong sys.path khi dùng -S : False

@@ -1,0 +1,6 @@
+Câu SQL sau khi ghép: SELECT id, secret_note FROM stores WHERE name = 'x' OR '1'='1'
+Ghép chuỗi trả về: [('HM01', 'mật khẩu wifi: 12345678'), ('HM17', 'két sắt ở kho sau')]
+Tham số hóa trả về: []
+Tham số có tên: ('HM17', 'Hoa Mai Hà Đông')
+Không tham số hóa được tên bảng: near "?": syntax error
+Sắp theo tên: ['HM01', 'HM17']

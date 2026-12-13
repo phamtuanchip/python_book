@@ -1,0 +1,14 @@
+1) Token:
+   NAME    'total'
+   OP      '='
+   NAME    'total'
+   OP      '+'
+   NAME    'amount'
+2) AST:
+   Assign(targets=[Name(id='total', ctx=Store())], value=BinOp(left=Name(id='total'), op=Add(), right=Name(id='amount')))
+3) Bytecode của hàm cộng dồn:
+   LOAD_FAST_BORROW_LOAD_FAST_BORROW total, amount
+   BINARY_OP              +
+   STORE_FAST             total
+   LOAD_FAST_BORROW       total
+   RETURN_VALUE           

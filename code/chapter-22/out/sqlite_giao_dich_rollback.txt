@@ -1,0 +1,6 @@
+Sau lượt 1: 2 dòng; đang trong transaction? True
+  Giữa lượt 2, kết nối này thấy: 3 dòng
+Lượt 2 lỗi: CHECK constraint failed: amount_vnd > 0
+Sau lượt 2: 2 dòng (A003 đã bị rollback)
+Bỏ riêng dòng trùng A001, giữ A005
+Cuối cùng: ['A001', 'A002', 'A005']

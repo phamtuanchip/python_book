@@ -1,0 +1,10 @@
+TypeError: Object of type Decimal is not JSON serializable
+{"thang": "2026-12", "nhom": "V\u1edf, b\u00fat", "tong": "70000.50", "lap_ngay": "2026-12-10"}
+{"lap_ngay": "2026-12-10", "nhom": "Vở, bút", "thang": "2026-12", "tong": "70000.50"}
+byte UTF-8: 88 | với ensure_ascii=True: 95
+float  : 0.30000000000000004 | Decimal: 0.3
+chuỗi: Văn phòng phẩm Hoa Mai | số cửa hàng: 38
+bat_dau: datetime.date(2026, 3, 1)
+thư mục: D:\du_lieu\hoa_mai | cửa hàng: [3, 17]
+TOMLDecodeError: Cannot overwrite a value (at line 2, column 17)
+ghi TOML trong thư viện chuẩn? False

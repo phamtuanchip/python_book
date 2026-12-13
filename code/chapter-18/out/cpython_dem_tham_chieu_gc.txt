@@ -1,0 +1,10 @@
+thêm 1 tên + 2 chỗ trong list -> refcount tăng 3
+xóa đi -> chênh lệch còn 0
+None bất tử? True | 7 bất tử? True | list bất tử? False
+tạo 1000 tham chiếu tới None, refcount đổi? False
+không chu trình: còn sống sau del? False
+chu trình: còn sống sau del? True
+gc.collect() thu hồi được >= 2 đối tượng? True | còn sống? False
+ngưỡng gc (gen0, gen1, gen2): (2000, 10, 10)
+số thế hệ gc: 3
+int có được gc theo dõi? False | list? True

@@ -1,0 +1,5 @@
+Chặn được open: name 'open' is not defined
+Tìm thấy lớp: _wrap_close từ module os
+Với tới được os.system: True
+Số lớp con trực tiếp của object > 100: True
+Audit hook ghi nhận: ['compile', 'exec']

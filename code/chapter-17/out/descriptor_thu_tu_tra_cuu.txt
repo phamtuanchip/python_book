@@ -1,0 +1,8 @@
+a -> từ __dict__ instance
+b -> từ data descriptor
+property có __get__/__set__: True True
+gán property không setter: property 'ten' of 'CuaHang' object has no setter
+hàm có __set__? False
+method xin chào | __self__ là ch: True
+ch.chao() -> bị che bởi __dict__
+CuaHang.__getattribute__ là của object: True

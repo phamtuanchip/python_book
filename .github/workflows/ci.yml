@@ -1,0 +1,21 @@
+name: Code samples
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      # Python 3.15 + numpy + pytest theo code/pyproject.toml va code/uv.lock
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --project code --locked
+      - run: npm ci
+      - name: Chay moi vi du + pytest, ghi output that
+        run: uv run --project code python tools/verify.py
+      - name: Kiem tra nguon sach
+        run: node tools/build.js check
+      - uses: actions/upload-artifact@v4
+        with:
+          name: out
+          path: code/chapter-*/out/*.txt

@@ -1,0 +1,18 @@
+Giao dịch trùng bị bỏ qua: ['A002 (may_mac.csv)', 'A003 (may_mac.csv)']
+Số giao dịch duy nhất: 4
+
+Doanh thu theo nhóm (dict giữ thứ tự chèn):
+   Sách       75,000 đ
+   Vở, bút    37,000 đ
+
+Tháng 12/2026: 70,000 đ
+
+Phép toán tập hợp:
+   có ở cả hai tệp (&): ['A002', 'A003']
+   chỉ ở tệp 1 (-):     ['A001']
+   hợp (|):             ['A001', 'A002', 'A003', 'A004']
+   đúng một tệp (^):    ['A001', 'A004']
+
+Khóa dict phải hashable:
+   TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
+   tuple thì được: {('Sách', 12): 45000}

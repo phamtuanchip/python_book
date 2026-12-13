@@ -1,0 +1,4 @@
+Số nhịp tim trong 0,3 s khi gọi thẳng: 0
+Khi dùng to_thread có ít nhất 5 nhịp: True
+Quên await -> RuntimeWarning : coroutine 'sleep' was never awaited
+asyncio.run() trong loop -> asyncio.run() cannot be called from a running event loop

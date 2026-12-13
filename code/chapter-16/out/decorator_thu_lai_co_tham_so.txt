@@ -1,0 +1,7 @@
+  lần 1 hỏng (cửa hàng 17 không phản hồi); chờ 0.5s rồi thử lại
+  lần 2 hỏng (cửa hàng 17 không phản hồi); chờ 1.0s rồi thử lại
+1. kết quả: 1250000 | đã chờ: [0.5, 1.0]
+  lần 1 hỏng (mạng nội bộ đứt); chờ 0.5s rồi thử lại
+2. bỏ cuộc: mạng nội bộ đứt | ghi chú: ['đã thử 2 lần với luon_hong']
+3. lỗi không nằm trong danh sách -> ném ngay: ngày 31/02
+4. quên ngoặc @thu_lai -> TypeError: '<' not supported between instances of 'function' and 'int'

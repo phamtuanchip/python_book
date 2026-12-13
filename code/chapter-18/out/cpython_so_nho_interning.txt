@@ -1,0 +1,15 @@
+Python 3.15: int được cache từ -5 tới 1024
+chuỗi ghép lúc chạy cùng đối tượng? False
+sau sys.intern? True
+  int 0                      28 byte
+  int 2**30                  32 byte
+  int 2**100                 40 byte
+  float                      24 byte
+  str rỗng                   41 byte
+  str 'Hoa Mai'              48 byte
+  str 'Hoà Mai' (có dấu)     64 byte
+  tuple rỗng                 48 byte
+  list rỗng                  56 byte
+  dict rỗng                  64 byte
+  Decimal                   120 byte
+list cấp phát lại khi len đạt: [1, 5, 9, 17, 25, 33]

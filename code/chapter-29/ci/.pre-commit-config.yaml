@@ -1,0 +1,24 @@
+# .pre-commit-config.yaml (minh họa Chương 29). Cài một lần: uvx pre-commit install
+# Ghim `rev` theo phiên bản cụ thể; cập nhật có chủ đích bằng `pre-commit autoupdate`.
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6            # bản ghim lúc viết sách; cập nhật có chủ đích
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+      - id: ruff-format
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-toml
+      - id: check-yaml
+      - id: end-of-file-fixer
+      - id: detect-private-key   # chặn lỡ tay commit khóa bí mật
+  - repo: local
+    hooks:
+      - id: uv-lock-check
+        name: uv.lock khớp pyproject.toml
+        entry: uv lock --check
+        language: system
+        pass_filenames: false
+        files: ^(pyproject\.toml|uv\.lock)$

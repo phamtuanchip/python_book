@@ -1,0 +1,4 @@
+Python thuần : 250,128.608
+numpy (a @ b): 250,128.608
+Hai kết quả gần bằng nhau: True
+numpy nhanh hơn ít nhất 20 lần: True

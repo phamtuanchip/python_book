@@ -1,0 +1,7 @@
+Ma trận: (38, 122) int64 37.088 byte
+Tổng theo tháng (triệu): [16290.2, 12076.3, 11809.7, 13838.2]
+Khớp với Python thuần: True
+Top 5 tháng 12: ['HM23', 'HM26', 'HM09', 'HM04', 'HM05']
+Số cửa hàng tăng trưởng 11→12 trên 15%: 29
+Cuối tuần / ngày thường: 1,29
+Kích thước sau broadcasting: (38, 122) | giá trị lớn nhất: 8.6 tại HM17

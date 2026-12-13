@@ -1,0 +1,10 @@
+cách biểu diễn    byte/bản ghi  so với slots
+dict                       190          3.0x
+class thường               100          1.6x
+class __slots__             60          1.0x
+dataclass slots             60          1.0x
+tuple                       80          1.2x
+getsizeof Thuong: 48 | CoSlots: 56
+CoSlots.ma là: member_descriptor
+AttributeError: 'CoSlots' object has no attribute 'ghi_chu' and no __dict__ for setting new attributes
+dict thuộc tính khi bị hỏi tới: 96 byte

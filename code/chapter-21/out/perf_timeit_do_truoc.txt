@@ -1,0 +1,4 @@
+`in` trên list 10.000 phần tử chậm hơn set ít nhất 100 lần: True
+Hai cách nối chuỗi cho cùng kết quả: True
+join nhanh hơn += nhưng chưa tới 10 lần: True
+List comprehension và generator chênh nhau dưới 2 lần: True

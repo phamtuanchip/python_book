@@ -1,0 +1,13 @@
+=== Request (đúng từng byte gửi đi) ===
+GET /bao-cao?thang=2026-12 HTTP/1.1\r\n
+Host: 127.0.0.1:<cổng>\r\n
+Accept: application/json\r\n
+Connection: close\r\n
+\r\n
+=== Response ===
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 56
+
+{"ban_hoi": "/bao-cao?thang=2026-12", "tong_vnd": 70000}
+Tổng: 196 byte thô, trong đó body 56 byte

@@ -1,0 +1,4 @@
+list (O(n²)): 59 và 266 dòng trùng; thời gian tăng hơn 8 lần: True
+set  (O(n)) : 59 và 266 dòng trùng; thời gian tăng hơn 8 lần: False
+cache_info: CacheInfo(hits=49970, misses=30, maxsize=None, currsize=30)
+Có cache nhanh hơn ít nhất 5 lần: True

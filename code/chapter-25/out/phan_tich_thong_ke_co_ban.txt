@@ -1,0 +1,8 @@
+Số ngày: 122
+Trung bình  (mean)  : 15.150.410
+Trung vị    (median): 13.622.000
+Độ lệch chuẩn mẫu   : 4.627.806
+Tứ phân vị Q1/Q3    : 11.970.500 / 17.665.500
+Hệ số tương quan Pearson cuối tuần ~ doanh thu: 0.45
+Độ dốc xu hướng tháng 10-11: -5.447 VND/ngày
+fmean (float, nhanh) bằng mean? True

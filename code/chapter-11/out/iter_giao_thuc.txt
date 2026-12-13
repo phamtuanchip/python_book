@@ -1,0 +1,14 @@
+thăm CH03
+thăm CH17
+thăm CH21
+lần 1: ['CH03', 'CH17', 'CH21']
+lần 2: ['CH03', 'CH17', 'CH21']
+iterator lần 1: ['CH03', 'CH17', 'CH21']
+iterator lần 2: []
+iter(it) is it: True
+list      là iterator? False
+zip       là iterator? True
+map       là iterator? True
+file-like là iterator? True
+range     là iterator? False
+đọc tới dòng trống: ['A001', 'A002']

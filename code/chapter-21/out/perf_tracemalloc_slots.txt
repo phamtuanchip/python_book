@@ -1,0 +1,12 @@
+dict                   ~ 224 byte/giao dịch
+class thường           ~ 136 byte/giao dịch
+class (chạm __dict__)  ~ 200 byte/giao dịch
+class __slots__        ~  96 byte/giao dịch
+dataclass(slots)       ~  96 byte/giao dịch
+tuple                  ~ 112 byte/giao dịch
+3 cột numpy            ~  12 byte/giao dịch
+__slots__ tiết kiệm ít nhất 20% so với class thường: True
+Chạm vào __dict__ làm class thường phình ra ít nhất 1,3 lần: True
+numpy nhỏ hơn dict ít nhất 15 lần: True
+Đối tượng __slots__ không có __dict__: True
+Dòng cấp phát nhiều nhất khi tạo bản dict: dòng 38 -> "dict": lambda: [{"ch": i % 38 + 1, "nga

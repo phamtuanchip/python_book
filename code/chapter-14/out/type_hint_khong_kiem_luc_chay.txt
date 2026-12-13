@@ -1,0 +1,5 @@
+1. 4500025000
+   cong_doanh_thu(list[str]) -> TypeError: unsupported operand type(s) for +: 'int' and 'str'
+2. {'cac_dong': list[int], 'return': <class 'int'>}
+3. 70000
+    cong_hai(): b phải là int, nhận str

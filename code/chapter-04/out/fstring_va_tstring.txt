@@ -1,0 +1,10 @@
+Hoa Mai #17: 70,000 VND
+      70,000|70_000      |   70000    |
+8.2% | 0.083 | 1.234500e+03
+total=70000 'Hoa Mai #17'
+******tháng 12******
+Sách: 45,000
+70.000 ₫
+Template ('<p>Ghi chú của ', ': ', '</p>')
+<p>Ghi chú của Hoa Mai #17: &lt;script&gt;alert(&#x27;hack&#x27;)&lt;/script&gt;</p>
+[('store', None, ''), ('note', None, '')]

@@ -1,0 +1,14 @@
+1) LEGB: tinh_vat(45_000) = 3600
+2) UnboundLocalError: cannot access local variable 'ty_le_vat' where it is not associated with a value
+
+3) Closure giữ trạng thái riêng: cửa hàng 17: 3 | cửa hàng 5: 1
+   biến tự do: ('dem', 'ten') | giá trị trong cell: [3, 'cửa hàng 17']
+
+4) Late binding: closure nhớ BIẾN, không nhớ GIÁ TRỊ
+   sai:  [300, 300, 300]
+   đúng: [100, 200, 300]
+
+5) Hàm là đối tượng: truyền như dữ liệu
+   sorted theo tiền giảm dần: [('A001', 45000), ('A003', 30000), ('A002', 25000)]
+   vat(45000) = 3600  [tinh_vat]
+   phi_ship(45000) = 15000  [<lambda>]

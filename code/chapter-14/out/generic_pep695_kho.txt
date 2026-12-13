@@ -1,0 +1,13 @@
+1. loc > 26000: [45000, 30000]
+2. dau_tien: (trống) A
+3. tong_tien: 0.3
+== Bên trong ==
+Kho.__type_params__: (T,) | kiểu: TypeVar
+Kho bases ngầm: ['Kho', 'Generic', 'object']
+Kho[int]: __main__.Kho[int] | __origin__ is Kho: True
+N.__constraints__: (<class 'int'>, <class 'decimal.Decimal'>)
+T.__infer_variance__: True
+TheoCuaHang: TypeAliasType | giá trị: dict[__main__.MaCuaHang, list[V]]
+TheoCuaHang[str]: __main__.TheoCuaHang[str]
+ChuaDinhNghia.__value__ -> name 'LopSeDinhNghiaSau' is not defined
+sau khi định nghĩa lớp: LopSeDinhNghiaSau

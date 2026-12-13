@@ -1,0 +1,7 @@
+1. tổng sổ cái: 65000
+2. HoaDon có kế thừa CoTongTien? False
+3. isinstance(HoaDon(...), CoTongTien): True
+4. isinstance(GiaMao(), CoTongTien): True
+5. isinstance(42, CoTongTien): False
+6. thành viên protocol: ['tong_tien']
+7. GiaMao lọt qua isinstance nhưng vỡ khi gọi: 'str' object is not callable

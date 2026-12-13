@@ -1,0 +1,6 @@
+store_17: [45000, 25000, 30000]
+report is store_17: True
+store_17 sau khi sửa backup: [45000, 25000, 30000]
+backup == store_17: False | backup is store_17: False
+total = 100000 | alias = 70000
+int -> str -> NoneType

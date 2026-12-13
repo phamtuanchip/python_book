@@ -1,0 +1,14 @@
+ký tự: 7 | byte UTF-8: 10 b'V\xe1\xbb\x9f, b\xc3\xbat'
+utf8.csv          4 byte đầu: b'cate'
+excel_bom.csv     4 byte đầu: b'\xef\xbb\xbfc'
+unicode_text.txt  4 byte đầu: b'\xff\xfec\x00'
+utf-8     -> '\ufeffcategory' | == 'category'? False
+utf-8-sig -> 'category' | == 'category'? True
+utf-8-sig đọc cả file không BOM: ['category', 'Vở, bút']
+utf-16 (BOM tự nhận chiều byte): Vở, bút
+UnicodeDecodeError: ordinal not in range(128) tại byte 10
+đọc UTF-8 bằng cp1252 (mojibake): Vá»Ÿ, bÃºt
+errors='replace': V���, b��t
+encoding mặc định: utf-8
+newline=None: b'A001\nA002\n'
+newline=''  : b'A001\r\nA002\r\n'

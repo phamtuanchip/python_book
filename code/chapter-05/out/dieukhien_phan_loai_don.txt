@@ -1,0 +1,21 @@
+A001:     45,000 đ  -> đơn nhỏ              khách quen
+A002:     25,000 đ  -> đơn nhỏ              (không có ghi chú)
+A003:     30,000 đ  -> đơn nhỏ              (không có ghi chú)
+B117:  1,250,000 đ  -> đơn lớn              mua sỉ đầu năm học
+B118:    -45,000 đ  -> hoàn tiền            trả lại vở
+B119:          0 đ  -> bất thường (0 đồng)  (không có ghi chú)
+
+Giá trị nào là falsy?
+  bool(             0) = False
+  bool(           0.0) = False
+  bool(  Decimal('0')) = False
+  bool(            '') = False
+  bool(           ' ') = True
+  bool(            []) = False
+  bool(           [0]) = True
+  bool(            {}) = False
+  bool(          None) = False
+  bool(           '0') = True
+
+'' or 'Cửa hàng chưa đặt tên' -> 'Cửa hàng chưa đặt tên'
+'17' and 'Hoa Mai'          -> 'Hoa Mai'

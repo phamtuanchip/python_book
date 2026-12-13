@@ -1,0 +1,15 @@
+Định nghĩa lớp Goc (lớp gốc, chưa có lớp cha dùng __init_subclass__):
+  1. __prepare__('Goc') -> namespace rỗng
+  3. Meta.__new__('Goc'), khóa: []
+  6. Meta.__init__('Goc')
+Định nghĩa lớp BaoCao:
+  1. __prepare__('BaoCao') -> namespace rỗng
+  2. đang chạy thân lớp
+  3. Meta.__new__('BaoCao'), khóa: ['truong', 'chay']
+  4. __set_name__(BaoCao, 'truong')
+  5. __init_subclass__(BaoCao)
+  6. Meta.__init__('BaoCao')
+type(BaoCao) = MetaTheoDoi | type(type) = type
+  * Meta.__call__: tạo instance của BaoCao
+bc.chay() = ok
+Dong(A001) (<class '__main__.Dong'>, <class 'object'>)

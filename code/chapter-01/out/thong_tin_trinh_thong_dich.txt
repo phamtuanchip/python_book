@@ -1,0 +1,8 @@
+Bản hiện thực      : CPython
+sys.implementation : cpython | cache_tag = cpython-315
+Phiên bản ngôn ngữ : 3.15.2 (final)
+Hệ điều hành       : Windows
+Số bit con trỏ     : 64
+GIL đang bật       : True
+JIT có sẵn         : False
+Tên file bytecode  : tong_doanh_thu.cpython-315.pyc

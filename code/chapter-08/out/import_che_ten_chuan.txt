@@ -1,0 +1,9 @@
+1) Chưa có csv.py: chạy bình thường
+   đọc được: [{'ma': 'A001', 'tien': '45000'}]
+
+2) Có csv.py cạnh bao_cao.py: thư mục script đứng ĐẦU sys.path
+   (csv.py của Lan đang chạy!)
+   AttributeError: module 'csv' has no attribute 'DictReader' (consider renaming '<tmp>/csv.py' since it has the same name as the standard library module named 'csv' and prevents importing that standard library module)
+
+3) python -P bao_cao.py: không chèn thư mục script vào sys.path
+   đọc được: [{'ma': 'A001', 'tien': '45000'}]

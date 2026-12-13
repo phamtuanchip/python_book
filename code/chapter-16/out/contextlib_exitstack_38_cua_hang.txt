@@ -1,0 +1,14 @@
+1. @contextmanager
+  bắt đầu: tính tỉ lệ
+  trong khối, nhãn = TÍNH TỈ LỆ
+  tính tỉ lệ: chia cho 0, bỏ qua
+  kết thúc: tính tỉ lệ
+   ...chạy tiếp
+2. ExitStack mở cùng lúc 38 file, đóng hết kể cả khi lỗi
+  (callback) đã đóng 38 file
+   tổng 38 cửa hàng: 1.111.500 đ | còn file nào mở? False
+3. suppress + chdir (từ Python 3.11)
+   xóa file không tồn tại: im lặng
+   trong chdir thấy 38 file
+   ra khỏi chdir, quay về thư mục cũ: True
+4. redirect_stdout bắt được: 'dòng này không ra màn hình\n'

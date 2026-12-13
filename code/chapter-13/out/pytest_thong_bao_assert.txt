@@ -1,0 +1,21 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+________________________________ test_tong_so _________________________________
+test_tam_ch13.py:7: in test_tong_so
+    assert sum(doanh_thu) == 75000
+E   assert 70000 == 75000
+E    +  where 70000 = sum([45000, 25000])
+_______________________________ test_tong_dict ________________________________
+test_tam_ch13.py:10: in test_tong_dict
+    assert tong_thang([45000, 25000]) == {"2026-12": 70000, "2027-01": 30000}
+E   AssertionError: assert {'2026-12': 70000} == {'2026-12': 7...27-01': 30000}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Right contains 1 more item:
+E     {'2027-01': 30000}
+E     Use -v to get more diff
+=========================== short test summary info ===========================
+FAILED test_tam_ch13.py::test_tong_so - assert 70000 == 75000
+FAILED test_tam_ch13.py::test_tong_dict - AssertionError: assert {'2026-12': ...
+2 failed in <thời gian>s
+exit code của pytest: 1

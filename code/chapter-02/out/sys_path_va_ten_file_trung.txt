@@ -1,0 +1,3 @@
+Chưa có csv.py               -> csv lấy từ: thư viện chuẩn
+Thêm csv.py cạnh script      -> Xin chào từ csv.py tự viết! / csv lấy từ: file csv.py của tôi
+Thêm csv.py, chạy với -P     -> csv lấy từ: thư viện chuẩn

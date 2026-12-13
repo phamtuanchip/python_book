@@ -1,0 +1,21 @@
+1) Sau 'lazy import', module CHƯA được nạp:
+   '_kho_nang' in sys.modules: False
+   '_kho_nang' in sys.lazy_modules: True
+   chế độ hiện tại sys.get_lazy_imports(): normal
+
+2) Lần đầu dùng tên -> nạp thật (reify), rồi như import thường:
+   >>> _kho_nang: đang nạp (tốn kém)...
+   số mặt hàng: 200000
+   '_kho_nang' in sys.modules: True
+   dumps (lazy from): {"ma": "A001", "tien": 45000}
+
+3) Chỉ được dùng ở cấp module, ngoài try/except, không có dạng *:
+   SyntaxError : lazy import not allowed inside functions
+   SyntaxError : lazy import not allowed inside try/except blocks
+   SyntaxError : lazy from ... import * is not allowed
+   OK          : lazy = 3  # 'lazy' là soft keyword, vẫn đặt tên biến được
+
+4) Đo ở tiến trình con: import 5 module chuẩn rồi KHÔNG dùng tới
+   import thường            : +145 module so với lazy
+   lazy import              : nhanh hơn trên 10 lần
+   -X lazy_imports=all      : số module giống lazy import? True

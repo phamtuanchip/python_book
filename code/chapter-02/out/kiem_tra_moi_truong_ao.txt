@@ -1,0 +1,6 @@
+Phiên bản           : 3.15.2
+Đang trong venv     : True
+Tên thư mục venv    : .venv
+Khóa trong pyvenv.cfg: home, implementation, include-system-site-packages, prompt, uv, version_info
+site-packages thuộc venv: True
+numpy cài trong venv     : True

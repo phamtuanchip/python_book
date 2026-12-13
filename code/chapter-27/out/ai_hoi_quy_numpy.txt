@@ -1,0 +1,8 @@
+epoch   0  MSE = 442.5809
+epoch  10  MSE =   6.1526
+epoch  50  MSE =   1.0622
+epoch 200  MSE =   1.0622
+Gradient descent : y ≈ 3.940 + 2.467·x
+np.linalg.lstsq  : y ≈ 3.940 + 2.467·x
+Hai cách trùng nhau (sai lệch < 1e-3): True
+Cửa hàng có 8 nghìn học sinh: dự đoán ≈ 23.7 triệu đồng/tuần

@@ -1,0 +1,8 @@
+Hàm có tottime lớn nhất: bao_cao_cham
+tim_san_pham và _strptime nằm trong top 5: True
+  bao_cao_cham   được gọi     1 lần
+  tim_san_pham   được gọi  7823 lần
+  _strptime      được gọi  7823 lần
+Hơn nửa thời gian nằm trong thân bao_cao_cham (không phải hàm con): True
+Bản sửa cho đúng kết quả cũ: True
+Bản sửa nhanh hơn ít nhất 20 lần (8.000 dòng): True

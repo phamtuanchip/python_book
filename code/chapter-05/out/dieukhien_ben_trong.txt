@@ -1,0 +1,16 @@
+1) Các lệnh bytecode của tim_am (for ... else):
+   GET_ITER           
+   FOR_ITER           to L3
+   POP_JUMP_IF_TRUE   to L2
+   JUMP_BACKWARD      to L1
+   RETURN_VALUE       
+   END_FOR            
+   RETURN_VALUE       
+
+2) Số lệnh COMPARE_OP: if/elif = 40, match = 40, dict = 0
+
+3) Thời gian tương đối (đo trên máy tác giả, lấy min của 7 lần):
+   khóa khớp nhánh đầu    if/elif: ngang hoặc nhanh hơn dict
+   khóa khớp nhánh đầu    match  : ngang hoặc nhanh hơn dict
+   khóa khớp nhánh cuối   if/elif: chậm hơn dict từ 3 lần trở lên
+   khóa khớp nhánh cuối   match  : chậm hơn dict từ 3 lần trở lên

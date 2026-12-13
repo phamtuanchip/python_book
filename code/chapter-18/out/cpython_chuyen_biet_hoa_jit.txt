@@ -1,0 +1,7 @@
+trước khi chạy       : ['BINARY_OP']
+sau 1000 lần với int : ['BINARY_OP_ADD_INT']
+hàm khác, với str    : ['BINARY_OP_ADD_UNICODE']
+hàm khác, với float  : ['BINARY_OP_ADD_FLOAT']
+cong() đổi sang str  : ['BINARY_OP_ADD_UNICODE']
+JIT có trong bản build? False | đang bật? False
+-> chạy bằng interpreter chuyên biệt hóa, không có JIT copy-and-patch

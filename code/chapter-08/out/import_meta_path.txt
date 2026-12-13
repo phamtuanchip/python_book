@@ -1,0 +1,14 @@
+1) Bytecode của ba dạng import:
+   dòng 1: IMPORT_NAME  json
+   dòng 1: STORE_NAME   json
+   dòng 2: IMPORT_NAME  csv + lazy
+   dòng 2: STORE_NAME   csv
+   dòng 3: IMPORT_NAME  decimal
+   dòng 3: IMPORT_FROM  Decimal
+   dòng 3: STORE_NAME   D
+
+2) sys.meta_path: ['BuiltinImporter', 'FrozenImporter', 'PathFinder']
+
+3) cau_hinh_hoa_mai.SO_CUA_HANG = 38 | origin: <bộ nhớ>
+   NgheLen bị hỏi 40 lần; năm tên đầu: ['cau_hinh_hoa_mai', 'email', 'email.message', 'binascii', 're']
+   'dis' (đã nạp từ trước) có bị hỏi lại? False

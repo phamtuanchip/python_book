@@ -1,0 +1,9 @@
+A001: 5000
+A002: None
+A003 có mặc định 0: 0
+A003 không mặc định: 'Chưa có thông tin giảm giá cho A003'
+repr: MISSING | bool: True | kiểu: sentinel
+   0: not value=True  value is None=False
+  '': not value=True  value is None=False
+  []: not value=True  value is None=False
+None: not value=True  value is None=True

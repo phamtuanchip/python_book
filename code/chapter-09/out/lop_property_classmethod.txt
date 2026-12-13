@@ -1,0 +1,10 @@
+A001 45000
+ValueError: A001: số tiền âm -5
+TypeError: A001: số tiền phải là int (đồng), nhận float
+TypeError: A001: số tiền phải là int (đồng), nhận bool
+  (tính khoa_bao_cao cho A001)
+2026-12/A001
+2026-12/A001
+đã cache trong __dict__: True
+GiaoDichHoaMai 25000
+GiaoDich.so_tien là: property

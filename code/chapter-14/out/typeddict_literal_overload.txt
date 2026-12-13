@@ -1,0 +1,11 @@
+1. TypedDict lúc chạy chỉ là: dict
+   khóa bắt buộc: ['amount_vnd', 'sold_on', 'txn_id']
+   khóa tùy chọn: ['kenh']
+   khóa chỉ đọc : ['txn_id']
+   dict sai kiểu vẫn tạo được: {'txn_id': 'A002', 'amount_vnd': '25.000'}
+2. doc_tien: 45000 None
+   số overload đăng ký: 2
+   chữ ký các overload: [<class 'int'>, <class 'NoneType'>]
+3. la_kenh('online') -> True
+3. la_kenh('zalo') -> False
+   Literal giữ lại giá trị: ('cua_hang', 'online')

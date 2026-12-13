@@ -1,0 +1,10 @@
+list: vỏ 8.0 MB + 1000000 đối tượng int 28.0 MB
+ndarray int64: 8.0 MB dữ liệu, 112 byte đầu đề
+Mỗi int Python: 28 byte; mỗi phần tử int64: 8 byte
+Cùng kết quả: True
+np.sum nhanh hơn sum(list) ít nhất 5 lần: True
+Tổng int64 của [2^62, 2^62]: -9223372036854775808 | Python: 9223372036854775808
+vòng lặp += : 100000.00000133288
+sum()      : 100000.0 (từ 3.12 dùng tổng bù Neumaier)
+np.sum     : 100000.00000000003 (cộng theo cặp — pairwise)
+math.fsum  : 100000.0 (chính xác tới làm tròn cuối)

@@ -1,0 +1,11 @@
+registry: {'csv': 'XuatCSV', 'md': 'XuatMarkdown'}
+--- .csv
+A001,45000
+A002,25000
+--- .md
+| mã | tiền |
+|---|---|
+| A001 | 45,000 |
+| A002 | 25,000 |
+lỗi khi định nghĩa lớp: đuôi .csv đã do XuatCSV đăng ký
+XuatCSV2 có trong registry? False

@@ -1,0 +1,31 @@
+$ so-nho --db so_nho.sqlite3 bao-cao 2026-12
+  [stderr] lỗi: chưa có database so_nho.sqlite3; hãy chạy lệnh nhap trước
+  (mã thoát 1)
+$ so-nho --db so_nho.sqlite3 nhap --cua-hang HM01 hm01_thang12.csv
+{"inserted": 3, "duplicates": 0}
+  (mã thoát 0)
+$ so-nho --db so_nho.sqlite3 nhap --cua-hang HM01 hm01_thang12.csv
+{"inserted": 0, "duplicates": 3}
+  (mã thoát 0)
+$ so-nho --db so_nho.sqlite3 nhap --cua-hang HM17 hm17_thang12.csv
+{"inserted": 2, "duplicates": 0}
+  (mã thoát 0)
+$ so-nho --db so_nho.sqlite3 nhap --cua-hang HM01 hm01_sua_tay.csv
+  [stderr] lỗi: HM01/A002: đã lưu ('2026-12-02', 'Vở, bút', 25000), file ghi ('2026-12-02', 'Vở, bút', 52000); đã hủy toàn bộ lượt nhập
+  (mã thoát 1)
+$ so-nho --db so_nho.sqlite3 nhap --cua-hang HM17 hm17_loi.csv
+  [stderr] lỗi: hm17_loi.csv: dòng 2: ngày không tồn tại '2026-02-31'
+  (mã thoát 1)
+$ so-nho --db so_nho.sqlite3 bao-cao 2026-12
+Báo cáo tháng 2026-12
+  Số giao dịch: 4
+  Tổng        : 255.000 VND
+    Lịch 2027                   120.000 VND
+    Sách                        110.000 VND
+    Vở, bút                      25.000 VND
+  (mã thoát 0)
+$ so-nho --db so_nho.sqlite3 bao-cao 2026-12 --cua-hang HM01 --json
+{"thang": "2026-12", "cua_hang": "HM01", "so_giao_dich": 2, "tong_vnd": 70000, "theo_hang_muc": {"Sách": 45000, "Vở, bút": 25000}, "theo_cua_hang": {"HM01": 70000}}
+  (mã thoát 0)
+GET /api/suc-khoe -> 200 {'ok': True, 'phien_ban': '1.0.0'}
+GET /api/bao-cao?thang=2027-01 -> 200 {'thang': '2027-01', 'cua_hang': None, 'so_giao_dich': 1, 'tong_vnd': 30000, 'theo_hang_muc': {'Sách': 30000}, 'theo_cua_hang': {'HM01': 30000}}

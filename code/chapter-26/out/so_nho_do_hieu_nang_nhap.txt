@@ -1,0 +1,8 @@
+Lần 1: {'inserted': 60000, 'duplicates': 0} | lần 2: {'inserted': 0, 'duplicates': 60000}
+Nhập lần 1 dưới 10 giây: True
+Nhập lại dưới 10 giây: True; chênh lệch giữa hai lần không quá 3 lần: True
+Kế hoạch báo cáo: ['SEARCH sales USING INDEX idx_sales_day (sold_on>? AND sold_on<?)', 'USE TEMP B-TREE FOR LAST TERM OF ORDER BY']
+Tháng 12: 15431 giao dịch, 3.878.171.000 VND
+Báo cáo tháng dưới 1 giây: True
+Sale có __dict__ không? False
+sys.getsizeof: Sale(slots) = 72 byte; dict = 184 byte

@@ -1,0 +1,7 @@
+MRO: BoNhapHoaMai -> GhiVetMixin -> BoLocAmMixin -> BoNhapCsv -> BoNhap -> object
+  GhiVetMixin trước -> gọi super() tới BoLocAmMixin
+  BoLocAmMixin kiểm tra -> gọi super() tới BoNhapCsv
+  BoNhap.chuan_hoa(A001)
+[{'ma': 'A001', 'so_tien': 45000}]
+là BoNhap? True | là GhiVetMixin? True
+TypeError: Cannot create a consistent method resolution order (MRO) for bases X, Y

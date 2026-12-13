@@ -1,0 +1,8 @@
+journal_mode mặc định: delete
+chuyển sang         : wal
+Báo cáo thấy        : 70000
+Người ghi đã commit; tổng mới: 100000
+Báo cáo vẫn thấy    : 70000
+Báo cáo đọc lại     : 100000
+File cạnh database  : ['so_nho.sqlite3', 'so_nho.sqlite3-shm', 'so_nho.sqlite3-wal']
+Sau khi đóng hết    : ['so_nho.sqlite3']

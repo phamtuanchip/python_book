@@ -1,0 +1,5 @@
+decorator: CuaHang(ma='CH17', ten='Hoa Mai Cầu Giấy') ('ma', 'ten')
+__init_subclass__: ('ma', 'gia')
+metaclass: ('ma', 'tien')
+xung đột metaclass: metaclass conflict: the metaclass of a derived class must be a (non-strict) subclass of the metaclasses of all its bases
+sau khi ghép metaclass: MetaKetHop ('vi_tri',)

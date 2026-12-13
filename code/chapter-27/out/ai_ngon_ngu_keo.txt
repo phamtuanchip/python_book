@@ -1,0 +1,13 @@
+Một float Python       : 24 byte
+list 1.000 float (tổng): 32,856 byte
+ndarray 1.000 float64  : 8,000 byte dữ liệu
+Tỉ lệ list / ndarray   : ~4.1 lần
+shape (3, 4) strides (32, 8)
+shape (4, 3) strides (8, 32) | chung bộ nhớ: True
+memoryview: d 8 8000 | readonly: False
+arr[0] sau khi ghi qua memoryview: 42.0
+byte 16..23 của bytearray: 0000000000000a40
+Bytecode của `a @ b`:
+  LOAD_FAST_BORROW_LOAD_FAST_BORROW a, b
+  BINARY_OP            @
+  RETURN_VALUE         

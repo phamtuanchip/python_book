@@ -1,0 +1,5 @@
+{'type': 'http.response.start', 'status': 200, 'headers': [(b'content-type', b'application/json')]}
+{'type': 'http.response.body', 'body': b'{"duong_dan": "/hm01", "tong_vnd": 70000}'}
+{'type': 'http.response.start', 'status': 200, 'headers': [(b'content-type', b'application/json')]}
+{'type': 'http.response.body', 'body': b'{"duong_dan": "/hm17", "tong_vnd": 70000}'}
+Hai request mỗi cái chờ 0,2 s, tổng thời gian dưới 0,35 s: True

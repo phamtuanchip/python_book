@@ -1,0 +1,4 @@
+Gọi trực tiếp: dưới 1 ms/lần? True
+Qua HTTP chậm hơn gọi trực tiếp ít nhất 10 lần? True
+300 request được phục vụ bởi 300 thread khác nhau
+Hàm chạy trong mỗi thread: ['(process_request_thread)']

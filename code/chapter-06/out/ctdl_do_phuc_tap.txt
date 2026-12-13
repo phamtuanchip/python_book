@@ -1,0 +1,8 @@
+1) 'in' với 100,000 mã: set nhanh hơn list trên 1000 lần
+2) chèn đầu 10.000 lần: deque nhanh hơn list trên 10 lần
+3) dựng dict   100 khóa: hash hằng chậm hơn trên 10 lần
+3) dựng dict 4,000 khóa: hash hằng chậm hơn trên 1000 lần
+
+hash(-1) == hash(-2): True (-1 dành cho báo lỗi trong C API)
+hash(1) == hash(1.0) == hash(True): True
+vì thế {1: 'a', 1.0: 'b', True: 'c'} = {1: 'c'}

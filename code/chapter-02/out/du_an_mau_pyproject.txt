@@ -1,0 +1,15 @@
+so-nho/
+    .python-version
+    pyproject.toml
+    README.md
+    src/
+        so_nho/
+            __init__.py
+            cli.py
+    tests/
+        test_cli.py
+
+Tên gói      : so-nho 0.1.0
+Cần Python   : >=3.15
+Lệnh CLI     : so-nho -> so_nho.cli:main
+Nhóm dev     : ['pytest>=9']

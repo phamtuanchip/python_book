@@ -1,7 +1,10 @@
+node_modules/
+dist/
+formats/
 .venv/
 __pycache__/
 *.py[cod]
-*.class
 *.sqlite3
 *.sqlite3-*
 .env
+.pytest_cache/

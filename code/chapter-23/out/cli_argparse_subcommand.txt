@@ -1,0 +1,29 @@
+$ so-nho import hm17.csv --cua-hang HM17
+  -> {'db': 'so_nho.sqlite3', 'verbose': 0, 'command': 'import', 'csv_file': 'hm17.csv', 'cua_hang': 'HM17'}
+  mã thoát: 0
+$ so-nho -vv --db thu.sqlite3 report 2026-12 --dinh-dang json
+  -> {'db': 'thu.sqlite3', 'verbose': 2, 'command': 'report', 'thang': '2026-12', 'dinh_dang': 'json'}
+  mã thoát: 0
+$ so-nho report 2026-12 --dinh-dang jsn
+  [stderr] usage: so-nho report [-h] [--dinh-dang {bang,json}] YYYY-MM
+  [stderr] so-nho report: error: argument --dinh-dang: invalid choice: 'jsn', maybe you meant 'json'? (choose from 'bang', 'json')
+  mã thoát: 2
+$ so-nho import hm17.csv
+  [stderr] usage: so-nho import [-h] --cua-hang MÃ csv_file
+  [stderr] so-nho import: error: the following arguments are required: --cua-hang
+  mã thoát: 2
+$ so-nho 
+  [stderr] usage: so-nho [-h] [--db DB] [-v] LỆNH ...
+  [stderr] so-nho: error: the following arguments are required: LỆNH
+  mã thoát: 2
+
+--- so-nho report --help ---
+usage: so-nho report [-h] [--dinh-dang {bang,json}] YYYY-MM
+
+positional arguments:
+  YYYY-MM
+
+options:
+  -h, --help            show this help message and exit
+  --dinh-dang {bang,json}
+

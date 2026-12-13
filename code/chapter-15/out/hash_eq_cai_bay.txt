@@ -1,0 +1,9 @@
+1. MatHang.__hash__ = None
+   đưa vào set -> cannot use 'MatHang' as a set element (unhashable type: 'MatHang')
+2. but in ton_kho: False
+   MatHangSua('BUT-01') in ton_kho: False
+   nhưng dict vẫn có 1 phần tử — một khóa 'ma' không tìm lại được
+3. dataclass(frozen=True) tự sinh __hash__: True
+4. dataclass thường (eq=True, frozen=False): __hash__ = None
+5. hash(-1) == hash(-2): True (-1 dành cho báo lỗi ở tầng C)
+6. hash(1) == hash(1.0) == hash(True): True -> {1, 1.0, True} có 1 phần tử

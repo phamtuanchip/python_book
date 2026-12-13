@@ -1,0 +1,12 @@
+['tong']                                                -> tính tổng toàn chuỗi
+['tong', '17']                                          -> tính tổng cửa hàng số 17
+['tong', 'mười bảy']                                    -> không hiểu lệnh kiểu list
+['nhap', 'hoa_mai_03.csv', 'hoa_mai_04.csv']            -> nhập 2 tệp: hoa_mai_03.csv, hoa_mai_04.csv
+['q']                                                   -> thoát
+{'loai': 'hoan_tien', 'ma': 'B118', 'ly_do': 'trả vở'}  -> hoàn tiền cho giao dịch B118
+{'loai': 'xoa_het'}                                     -> loại lệnh JSON chưa hỗ trợ: 'xoa_het'
+GiaoDich(ma='B118', so_tien=-45000, cua_hang=5)         -> giao dịch âm -45,000 đ — cần kiểm tra
+GiaoDich(ma='A777', so_tien=99000, cua_hang=17)         -> A777 thuộc cửa hàng 17 (đang được kiểm toán)
+GiaoDich(ma='A001', so_tien=45000, cua_hang=2)          -> A001: 45,000 đ
+'tong 17'                                               -> chuỗi thô, hãy tách token trước: 'tong 17'
+3.14                                                    -> không hiểu lệnh kiểu float

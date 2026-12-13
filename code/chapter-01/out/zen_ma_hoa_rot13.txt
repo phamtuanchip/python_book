@@ -1,0 +1,4 @@
+Chuỗi lưu trong this.s : Gur Mra bs Clguba, ol Gvz Crgref
+Giải bằng codecs rot13 : The Zen of Python, by Tim Peters
+Giải bằng bảng this.d  : The Zen of Python, by Tim Peters
+Kích thước bảng this.d : 52 cặp ký tự

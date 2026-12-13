@@ -1,0 +1,11 @@
+Python 3.15
+frozendict hash được: True
+sentinel: 15000 chưa cấu hình None
+[*x for x in xs]: ['A001', 'A002', 'A003']
+t-string: True ('Cửa hàng: ', '') ['Hoa Mai <số 17>']
+except A, B: bắt được ValueError
+PEP 695: Hop(gia_tri=70000)
+match: nhập 3 dòng
+json đã nạp trước khi dùng? False
+json: {"ngoai_thanh": 30000, "noi_thanh": 15000}
+json đã nạp sau khi dùng? True

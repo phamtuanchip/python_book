@@ -1,0 +1,7 @@
+A) task.cancelled(): True
+   nhật ký: ['CH05: mở kết nối', 'CH05: bị hủy -> dọn dẹp', 'CH05: đóng kết nối']
+B) TaskGroup ném ExceptionGroup gồm ['CH17: ngày không tồn tại 31/02/2026']
+   nhật ký: ['CH01: mở kết nối', 'CH02: mở kết nối', 'CH01: bị hủy -> dọn dẹp', 'CH01: đóng kết nối', 'CH02: bị hủy -> dọn dẹp', 'CH02: đóng kết nối']
+C) gather(return_exceptions=True): ["'CH03 ok'", "ValueError('CH17: ngày không tồn tại 31/02/2026')"]
+D) timeout: TimeoutError; cm.expired() = True
+   wait_for cũng ném TimeoutError (là builtins.TimeoutError: True )

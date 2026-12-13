@@ -1,0 +1,18 @@
+str  : Vở, bút -> 7 ký tự
+bytes: b'V\xe1\xbb\x9f, b\xc3\xbat' -> 10 byte
+Từng byte (hex): 56 e1 bb 9f 2c 20 62 c3 ba 74
+
+Giải mã sai bằng latin-1 (mojibake): Vá», bÃºt
+Giải mã đúng utf-8                 : Vở, bút
+Cắt giữa ký tự: unexpected end of data tại byte 1
+errors='replace': V�
+
+Header đọc bằng utf-8    : '\ufefftxn_id'
+Header đọc bằng utf-8-sig: 'txn_id'
+
+cp1258 : 53 e1 63 68 -> Sách
+utf-8  : 53 c3 a1 63 68
+
+sys.flags.utf8_mode           : 1
+Bảng mã locale của hệ điều hành: cp1252
+Bảng mã mặc định của open()    : utf-8

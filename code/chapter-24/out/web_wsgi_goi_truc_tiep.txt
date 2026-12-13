@@ -1,0 +1,18 @@
+GET /api/bao-cao?thang=2026-12 -> 200 OK
+    {'thang': '2026-12', 'so_giao_dich': 2, 'tong_vnd': 70000, 'theo_hang_muc': {'Sách': 45000, 'Vở, bút': 25000}}
+GET /api/bao-cao?thang=2026-13 -> 400 Bad Request
+    {'loi': 'tham số thang phải có dạng YYYY-MM'}
+POST /api/bao-cao -> 405 Method Not Allowed
+    {'loi': 'chỉ hỗ trợ GET'}
+POST /api/giao-dich -> 401 Unauthorized
+    {'loi': 'thiếu hoặc sai token'}
+POST /api/giao-dich -> 201 Created
+    {'them_moi': True, 'txn_id': 'A009'}
+POST /api/giao-dich -> 200 OK
+    {'them_moi': False, 'txn_id': 'A009'}
+GET /api/bao-cao?thang=2026-12 -> 200 OK
+    {'thang': '2026-12', 'so_giao_dich': 3, 'tong_vnd': 85000, 'theo_hang_muc': {'Sách': 45000, 'Thiệp': 15000, 'Vở, bút': 25000}}
+GET /khong-co -> 404 Not Found
+    {'loi': 'không có đường dẫn này'}
+environ là dict thường với 16 khóa, ví dụ: {'REQUEST_METHOD': 'GET', 'PATH_INFO': '/api/bao-cao', 'SERVER_PROTOCOL': 'HTTP/1.0', 'wsgi.url_scheme': 'http'}
+sys.getsizeof(environ) = 464 byte (chỉ bảng băm, chưa kể giá trị)

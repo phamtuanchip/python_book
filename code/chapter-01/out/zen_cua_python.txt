@@ -1,0 +1,6 @@
+The Zen of Python, by Tim Peters
+Số câu cách ngôn: 19
+ 2. Explicit is better than implicit.
+ 7. Readability counts.
+10. Errors should never pass silently.
+12. In the face of ambiguity, refuse the temptation to guess.

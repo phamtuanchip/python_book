@@ -1,0 +1,33 @@
+CPython 3.15, con trỏ 8 byte
+
+1) list: các mốc dung lượng (số ô con trỏ đã cấp) khi append lần lượt
+   list rỗng: 56 byte
+   (độ dài lúc đổi -> số ô): 0->0, 1->4, 5->8, 9->16, 17->24, 25->32, 33->40, 41->52, 53->64, 65->76, 77->92
+   công thức (n + n//8 + 6) & ~3 khớp mọi mốc: True
+   list(range(17)) có số ô: 18 (gần vừa khít, không theo mốc)
+
+2) getsizeof chỉ đo phần vỏ, không đo phần tử
+   list 3 con trỏ: 80 byte; mỗi int 10**100: 72 byte
+
+3) dict: kích thước nhảy bậc khi số khóa vượt 2/3 số ô
+     0 khóa ->    64 byte
+     1 khóa ->   224 byte
+     6 khóa ->   352 byte
+    11 khóa ->   632 byte
+    22 khóa ->  1168 byte
+    43 khóa ->  2264 byte
+    86 khóa ->  4688 byte
+   ước lượng 8/16/128/256 ô: [224, 352, 2264, 4688]
+   5 khóa str: 184 byte (ước lượng 184) — mục không lưu hash
+
+4) set: thưa hơn dict (không có mảng mục dày riêng)
+     0 phần tử ->   216 byte
+     5 phần tử ->   728 byte
+    19 phần tử ->  2264 byte
+    77 phần tử ->  8408 byte
+
+5) Cùng 1.000 số nguyên trong bốn container (chỉ tính vỏ):
+   tuple   8048 byte
+   list    8056 byte
+   set    32984 byte
+   dict   36952 byte

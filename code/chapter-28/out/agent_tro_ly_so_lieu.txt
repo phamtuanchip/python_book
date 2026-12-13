@@ -1,0 +1,3 @@
+1) Tháng 12/2026: 2 giao dịch, tổng 70.000 đồng.  [kèm code đã chạy để kiểm lại]
+2) TỪ CHỐI CHẠY (import 'os' không nằm trong danh sách cho phép). Đã ghi log để người xem lại.
+3) KHÔNG CÓ KẾT QUẢ (timeout: quá 2 giây, tiến trình bị dừng). Không đoán số.

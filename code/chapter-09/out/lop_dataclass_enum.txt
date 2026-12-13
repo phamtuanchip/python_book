@@ -1,0 +1,13 @@
+GiaoDich(ngay=datetime.date(2026, 12, 1), ma='A001', nhom=<NhomHang.SACH: 'Sách'>, so_tien=45000)
+sắp xếp theo (ngay, ma): ['A001', 'A002', 'A003']
+2026-12: 2 giao dịch, tổng 70_000 VND
+hai báo cáo rỗng dùng chung list? False
+FrozenInstanceError: cannot assign to field 'so_tien'
+bản sửa: 31000 | bản gốc: 30000
+asdict: {'ngay': datetime.date(2026, 12, 2), 'ma': 'A002', 'nhom': <NhomHang.VO_BUT: 'Vở, bút'>, 'so_tien': 25000}
+True True
+ValueError: 'Sach' is not a valid NhomHang
+A003 -> sách
+A002 -> nhóm khác
+A001 -> sách giá trị lớn
+có __dict__? False | __slots__ = ('ngay', 'ma', 'nhom', 'so_tien')

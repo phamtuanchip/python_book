@@ -1,0 +1,19 @@
+$ python -m tong_hop_doanh_thu --version
+  [stdout] tong-hop-doanh-thu 0.1.0
+  mã thoát: 0
+$ python -m tong_hop_doanh_thu tong sales.csv
+  [stdout] Sách	75000
+  [stdout] Vở, bút	25000
+  [stdout] TỔNG	100000
+  mã thoát: 0
+$ python -m tong_hop_doanh_thu kiem-tra hm17.csv
+  [stdout] 1 lỗi
+  [stderr] hm17.csv:2: số tiền không hợp lệ '45.000'
+  mã thoát: 1
+$ python -m tong_hop_doanh_thu tong khong_co.csv
+  [stderr] lỗi: không mở được <thư mục tạm>/khong_co.csv
+  mã thoát: 1
+$ python -m tong_hop_doanh_thu xoa-het
+  [stderr] usage: tong-hop-doanh-thu [-h] [--version] LỆNH ...
+  [stderr] tong-hop-doanh-thu: error: argument LỆNH: invalid choice: 'xoa-het' (choose from 'tong', 'kiem-tra')
+  mã thoát: 2

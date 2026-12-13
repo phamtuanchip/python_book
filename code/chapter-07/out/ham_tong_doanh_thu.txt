@@ -1,0 +1,7 @@
+Tổng tất cả:      100,000 đ
+Tháng 12/2026:    70.000 đ
+Sách, mọi tháng:  75,000 VND
+cong_nhieu(...):  100000
+Mở gói dict làm đối số: 45000
+tong_doanh_thu(ds, '2026-12') -> TypeError: tong_doanh_thu() takes 1 positional argument but 2 were given
+doc_giao_dich(duong_dan=DATA) -> TypeError: doc_giao_dich() got some positional-only arguments passed as keyword arguments: 'duong_dan'

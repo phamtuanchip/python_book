@@ -1,0 +1,16 @@
+[project]
+name = "tong-hop-doanh-thu"
+version = "0.1.0"
+description = "Công cụ dòng lệnh cộng doanh thu từ file CSV bán hàng (ví dụ Chương 23)"
+readme = "README.md"
+requires-python = ">=3.15"
+license = "MIT"
+authors = [{ name = "Sổ nhỏ (hư cấu)" }]
+dependencies = []
+
+[project.scripts]
+tong-hop-doanh-thu = "tong_hop_doanh_thu.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"

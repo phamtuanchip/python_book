@@ -1,0 +1,18 @@
+1) Gói và module con
+   sonho_mini.__version__ = 0.1.0
+   __path__ (gói mới có): ['sonho_mini']
+   doc_tep.__name__ = sonho_mini.doc_tep | __package__ = sonho_mini
+   các module con đã vào sys.modules: ['sonho_mini', 'sonho_mini.doc_tep', 'sonho_mini.tien']
+
+2) Dùng API công khai
+   tháng 12/2026: 70.000 đ
+
+3) from sonho_mini import * chỉ lấy tên trong __all__
+    ['dinh_dang', 'doc_giao_dich', 'tong_tien']
+
+4) python -m sonho_mini: chạy __main__.py của gói
+    [__main__ trong gói sonho_mini] Doanh thu 2026-12: 70.000 đ
+    [__main__ trong gói sonho_mini] Doanh thu 2027-01: 30.000 đ
+
+5) Import tương đối chỉ có nghĩa bên trong một gói
+   chạy thẳng sonho_mini/doc_tep.py -> ImportError: attempted relative import with no known parent package

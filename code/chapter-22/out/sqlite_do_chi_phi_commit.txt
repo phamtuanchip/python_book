@@ -1,0 +1,5 @@
+commit từng dòng chậm hơn executemany ít nhất 20 lần: True
+vòng lặp execute chậm hơn executemany: True
+tuple: tuple 64 byte
+Row  : Row 48 byte; truy cập theo tên: 1000
+Row giữ tham chiếu tới tuple dữ liệu; getsizeof chỉ đo lớp vỏ: True

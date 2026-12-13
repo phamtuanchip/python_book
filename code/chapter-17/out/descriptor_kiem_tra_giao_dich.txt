@@ -1,0 +1,8 @@
+mã: 'A001' | thành tiền: 45000
+__dict__ của instance: {'_ma': 'A001', '_don_gia': Decimal('15000'), '_so_luong': 3}
+truy cập qua lớp: SoTienVND tên = don_gia
+từ chối: don_gia: không nhận float (xem Chương 3), nhận 25000.0
+từ chối: don_gia: phải là số nguyên không âm, nhận '-30000'
+từ chối: ma: phải là chuỗi không rỗng, nhận ''
+gán lại bị chặn: so_luong: phải là int >= 1, nhận 0
+sau khi ghi lén, gd.so_luong = 3

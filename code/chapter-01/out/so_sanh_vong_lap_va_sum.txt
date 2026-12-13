@@ -1,0 +1,4 @@
+Cùng kết quả: 499999500000
+  numpy_sum    nhanh nhất
+  builtin_sum  chậm hơn khoảng 14 lần
+  loop_sum     chậm hơn khoảng 89 lần

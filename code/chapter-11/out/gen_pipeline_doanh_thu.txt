@@ -1,0 +1,13 @@
+đã dựng pipeline, chưa đọc dòng nào: generator
+  đọc   A001
+  tách  A001
+  giữ   A001
+  đọc   A002
+  tách  A002
+  giữ   A002
+  đọc   A003
+  tách  A003
+  (đã đóng file)
+tổng tháng 12/2026: 70000
+bằng generator expression: 70000
+ValueError: I/O operation on closed file.

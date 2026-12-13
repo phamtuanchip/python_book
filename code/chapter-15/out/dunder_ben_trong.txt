@@ -1,0 +1,17 @@
+1. len(h) = 3 | h.__len__() = 99 -> len() tra trên type(h), bỏ qua instance
+2. Bytecode của a + b và len(x):
+   LOAD_NAME      a
+   LOAD_NAME      b
+   BINARY_OP      +
+   LOAD_NAME      len
+   LOAD_NAME      x
+   CALL           
+   LOAD_NAME      x
+   BINARY_OP      []
+3. Trai() + Phai()   -> Phai.__radd__
+   Trai() + PhaiCon() -> PhaiCon.__radd__ (lớp con được ưu tiên)
+4. len(xs) nhanh hơn xs.__len__(): True
+   len(h) (h là lớp Python) chậm hơn len(xs): True
+5. sau 100 lần gọi, cong: BINARY_OP_ADD_INT
+5. sau 100 lần gọi, cong_tien: BINARY_OP
+6. Slot C của list: wrapper_descriptor | của Hop: function

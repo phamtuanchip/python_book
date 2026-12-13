@@ -1,0 +1,29 @@
+== 1. Bytecode của một câu assert ==
+   LOAD_FAST_BORROW       tong
+   LOAD_CONST             70000
+   COMPARE_OP             bool(==)
+   POP_JUMP_IF_TRUE       to L1
+   NOT_TAKEN              
+   LOAD_COMMON_CONSTANT   AssertionError
+   LOAD_CONST             'lệch doanh thu'
+   CALL                   
+   RAISE_VARARGS          
+   LOAD_COMMON_CONSTANT   None
+   RETURN_VALUE           
+== 2. Với python -O, assert biến mất ==
+   python   : AssertionError: sai
+   python -O: vẫn chạy tiếp, __debug__ = False
+== 3. pytest viết lại assert thành gì ==
+   import builtins as @py_builtins
+   import _pytest.assertion.rewrite as @pytest_ar
+   
+   def test_tong():
+       tong = 45000 + 25000
+       @py_assert2 = 75000
+       @py_assert1 = tong == @py_assert2
+       if not @py_assert1:
+           @py_format4 = @pytest_ar._call_reprcompare(('==',), (@py_assert...
+           @py_format6 = ('' + 'assert %(py5)s') % {'py5': @py_format4}
+           raise AssertionError(@pytest_ar._format_explanation(@py_format6))
+       @py_assert1 = @py_assert2 = None
+   số nút AST: trước 16 -> sau 124

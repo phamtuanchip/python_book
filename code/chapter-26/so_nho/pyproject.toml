@@ -1,0 +1,23 @@
+[project]
+name = "so-nho"
+version = "1.0.0"
+description = "Sổ nhỏ: nhập CSV bán hàng vào SQLite (idempotent), báo cáo tháng, CLI và API nội bộ"
+readme = "README.md"
+requires-python = ">=3.15"
+license = "MIT"
+authors = [{ name = "Sổ nhỏ (hư cấu)" }]
+dependencies = []  # chỉ thư viện chuẩn
+
+[project.scripts]
+so-nho = "so_nho.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=9"]
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"

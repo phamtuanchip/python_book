@@ -1,0 +1,8 @@
+import argparse                  nạp thêm  22 module
+import csv, json                 nạp thêm  28 module
+import sqlite3                   nạp thêm  20 module
+import wsgiref.simple_server     nạp thêm  89 module
+sau 'lazy import': False lazy_import
+sau lần dùng đầu  : True module
+pytest 9.2.0 khai báo console_scripts: ['py.test = _pytest.config:_console_main', 'pytest = _pytest.config:_console_main']
+dist-info có các file: ['INSTALLER', 'LICENSE', 'METADATA', 'RECORD', 'REQUESTED', 'WHEEL', 'entry_points.txt', 'top_level.txt']

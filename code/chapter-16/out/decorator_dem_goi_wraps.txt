@@ -1,0 +1,8 @@
+1. Cú pháp @ chỉ là: tong = dem_goi(tong)
+  -> gọi tong(45000, 25000)
+  -> gọi tong(70000, 30000)
+   số lần gọi: 2
+2. Không có wraps: boc | None | (*args, **kwargs)
+   Có wraps      : tong | Cộng hai khoản tiền. | (a: int, b: int) -> int
+3. __wrapped__ trỏ về hàm gốc: 3 (không đi qua bộ đếm, so_lan vẫn = 2 )
+4. Thứ tự xếp chồng: <b><i>Chào Lan</i></b> == <b><i>Chào Lan</i></b>

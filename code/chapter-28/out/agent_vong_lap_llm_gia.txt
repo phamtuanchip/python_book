@@ -1,0 +1,5 @@
+[lượt 1] mô hình xin gọi liet_ke_cot({})
+          -> {'cot': ['txn_id', 'sold_on', 'category', 'amount_vnd']}
+[lượt 2] mô hình xin gọi tong_doanh_thu({'thang': '2026-12'})
+          -> {'thang': '2026-12', 'so_giao_dich': 2, 'tong_vnd': 70000}
+Trả lời chị Hà: Tháng 12/2026 có 2 giao dịch, tổng 70.000 đồng.

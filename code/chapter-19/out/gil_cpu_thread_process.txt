@@ -1,0 +1,4 @@
+GIL đang bật: True
+ThreadPoolExecutor      : không nhanh hơn đáng kể (dưới 1,5 lần)
+ProcessPoolExecutor     : nhanh hơn rõ rệt (từ 1,5 lần trở lên)
+InterpreterPoolExecutor : nhanh hơn rõ rệt (từ 1,5 lần trở lên)

@@ -1,0 +1,3 @@
+Dòng nóng nhất: _bao_cao_hoa_mai.py:44 trong bao_cao_cham()
+Mã nguồn dòng đó: if ma_gd in da_thay:                 # O(n) mỗi dòng -> O(n²) cả hàm
+Dòng này chiếm hơn 40% số mẫu: True

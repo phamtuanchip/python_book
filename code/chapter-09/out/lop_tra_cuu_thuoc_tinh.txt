@@ -1,0 +1,6 @@
+m.a -> từ data descriptor
+m.b -> từ __dict__
+m.c -> từ __dict__
+Thuong  : LOAD_ATTR_INSTANCE_VALUE
+CoSlots : LOAD_ATTR_SLOT
+chưa chạy: ['LOAD_ATTR']

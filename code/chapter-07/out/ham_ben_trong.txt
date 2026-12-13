@@ -1,0 +1,22 @@
+1) Giải phẫu hàm 'trong':
+   co_varnames (cục bộ): ('tien', 'tam')
+   co_freevars (từ hàm bao): ('he_so', 'phi')
+   co_names (global/thuộc tính): ('round', 'VAT')
+   co_argcount: 1 | ngoai.__code__.co_cellvars: ('he_so', 'phi')
+
+2) Lệnh nạp tên trong bytecode của 'trong':
+   LOAD_FAST_BORROW       tien
+   LOAD_DEREF             he_so
+   LOAD_DEREF             phi
+   STORE_FAST             tam
+   LOAD_GLOBAL            round + NULL
+   LOAD_FAST_BORROW       tam
+   LOAD_GLOBAL            VAT
+
+3) Đo trên máy tác giả (min của 7 lần):
+   vòng lặp gọi hàm cong() mỗi bước so với cộng tại chỗ: chậm hơn từ 1,5 lần trở lên
+
+4) Đệ quy: mỗi lời gọi Python tốn một frame; có giới hạn độ sâu
+   sys.getrecursionlimit() = 1000
+   dem_nguoc(500) = 500
+   dem_nguoc(100_000) -> RecursionError: maximum recursion depth exceeded...

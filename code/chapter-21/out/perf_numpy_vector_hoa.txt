@@ -1,0 +1,6 @@
+Số nhóm (cửa hàng, ngày): 1140
+Hai cách cho cùng kết quả: True
+Tổng doanh thu tháng 9: 38,218,608,000 đ
+numpy nhanh hơn vòng lặp ít nhất 10 lần: True
+CH17 từ 25/9: 5192 giao dịch, 201,663,000 đ
+Ép về int16 (tràn số): [-18036, 9464, -27536, 8000, -32536] so với gốc [47500, 75000, 38000, 8000, 33000]

@@ -1,0 +1,4 @@
+số cửa hàng: 38 | tổng số dòng: 741000
+kết quả giống tuần tự? True
+8 thread so với tuần tự: nhanh hơn trên 4 lần
+thread đang sống sau khi thoát with: 1

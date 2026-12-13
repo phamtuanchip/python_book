@@ -1,0 +1,7 @@
+Ngăn xếp frame, trong cùng trước:
+  doc_dong       dòng 16  biến: {'so_dong': 4812}
+  nhap_file      dòng 22  biến: {'ten_file': 'ch17.csv', 'dem': 4812}
+  chay_bao_cao   dòng 27  biến: {'cua_hang': 17}
+  <module>       dòng 30  biến: {}
+frame đã xong vẫn giữ biến: 1000 phần tử
+kiểu của f_locals (PEP 667, từ Python 3.13): FrameLocalsProxy

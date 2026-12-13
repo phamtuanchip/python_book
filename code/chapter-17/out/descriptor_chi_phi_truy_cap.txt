@@ -1,0 +1,6 @@
+Thuong        được chuyên biệt hóa thành LOAD_ATTR_INSTANCE_VALUE
+CoSlots       được chuyên biệt hóa thành LOAD_ATTR_SLOT
+CoProperty    được chuyên biệt hóa thành LOAD_ATTR_PROPERTY
+CoDescriptor  được chuyên biệt hóa thành LOAD_ATTR
+descriptor Python chậm hơn thuộc tính thường? True
+descriptor Python chậm hơn property?         True

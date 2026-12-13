@@ -1,0 +1,21 @@
+test_ngay_31_thang_2 (__main__.KiemTraNgay.test_ngay_31_thang_2) ... ok
+test_sai_co_chu_dich (__main__.KiemTraNgay.test_sai_co_chu_dich) ... FAIL
+test_cong_ba_dong (__main__.KiemTraSoTien.test_cong_ba_dong) ... ok
+test_khong_dung_float (__main__.KiemTraSoTien.test_khong_dung_float) ... ok
+test_so_am_bi_tu_choi (__main__.KiemTraSoTien.test_so_am_bi_tu_choi) ... ok
+
+======================================================================
+FAIL: test_sai_co_chu_dich (__main__.KiemTraNgay.test_sai_co_chu_dich)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "unittest_tong_doanh_thu.py", line 37, in test_sai_co_chu_dich
+    self.assertEqual(parse_so_tien("1.250.000"), 1_250_001)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1250000 != 1250001
+
+----------------------------------------------------------------------
+Ran 5 tests in <thời gian>s
+
+FAILED (failures=1)
+
+Số test: 5 | hỏng: 1 | lỗi: 0

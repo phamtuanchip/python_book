@@ -1,0 +1,14 @@
+GET /api/suc-khoe -> 200 (application/json; charset=utf-8)
+    {'ok': True}
+GET /api/bao-cao?thang=2026-12 -> 200 (application/json; charset=utf-8)
+    {'thang': '2026-12', 'so_giao_dich': 2, 'tong_vnd': 70000, 'theo_hang_muc': {'Sách': 45000, 'Vở, bút': 25000}}
+GET /api/bao-cao?thang=2026-12%27%20OR%201=1 -> 400 (application/json; charset=utf-8)
+    {'loi': 'tham số thang phải có dạng YYYY-MM'}
+POST /api/giao-dich -> 401 (application/json; charset=utf-8)
+    {'loi': 'thiếu hoặc sai token'}
+POST /api/giao-dich -> 201 (application/json; charset=utf-8)
+    {'them_moi': True, 'txn_id': 'B1'}
+POST /api/giao-dich -> 413 (application/json; charset=utf-8)
+    {'loi': 'body tối đa 4096 byte'}
+GET /api/bao-cao?thang=2026-12 -> 200 (application/json; charset=utf-8)
+    {'thang': '2026-12', 'so_giao_dich': 3, 'tong_vnd': 120000, 'theo_hang_muc': {'Sách': 95000, 'Vở, bút': 25000}}

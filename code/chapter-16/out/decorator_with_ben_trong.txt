@@ -1,0 +1,45 @@
+== Bytecode decorator ==
+   LOAD_NAME              deco
+   LOAD_CONST             <code object f>
+   MAKE_FUNCTION          
+   CALL                   
+   STORE_NAME             f
+   LOAD_COMMON_CONSTANT   None
+   RETURN_VALUE           
+== Bytecode with ==
+   LOAD_NAME              cm
+   COPY                   
+   LOAD_SPECIAL           __exit__
+   SWAP                   
+   SWAP                   
+   LOAD_SPECIAL           __enter__
+   CALL                   
+   STORE_NAME             x
+   LOAD_COMMON_CONSTANT   None
+   LOAD_COMMON_CONSTANT   None
+   LOAD_COMMON_CONSTANT   None
+   CALL                   
+   POP_TOP                
+   LOAD_COMMON_CONSTANT   None
+   RETURN_VALUE           
+   PUSH_EXC_INFO          
+   WITH_EXCEPT_START      
+   TO_BOOL                
+   POP_JUMP_IF_TRUE       to L1
+   RERAISE                
+   POP_TOP                
+   POP_EXCEPT             
+   POP_TOP                
+   POP_TOP                
+   POP_TOP                
+   LOAD_COMMON_CONSTANT   None
+   RETURN_VALUE           
+   COPY                   
+   POP_EXCEPT             
+   RERAISE                
+== Decorator chạy lúc NẠP module, không phải lúc gọi ==
+   ['đăng ký bao_cao_ngay', 'module nạp xong']
+== Chi phí lớp bọc (trên máy tác giả) ==
+   1 lớp bọc chậm hơn gọi trực tiếp: True
+   3 lớp bọc chậm hơn 1 lớp: True
+   cong_3 có 3 lớp __wrapped__; inspect.unwrap về đúng hàm gốc: True

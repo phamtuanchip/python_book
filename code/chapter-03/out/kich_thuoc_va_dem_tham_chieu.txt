@@ -1,0 +1,14 @@
+Kích thước (byte) trên CPython 64 bit:
+  0           28
+  1           28
+  2**30 - 1   28
+  2**30       32
+  2**60       36
+  2**90       40
+  0.1         24
+  True        28
+
+Bộ đệm số nguyên nhỏ trên bản này: -5..1024
+None bất tử: True | 1025 bất tử: False
+refcount tăng khi gắn thêm tên: 1
+refcount sau del alias trở về: True

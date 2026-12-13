@@ -1,0 +1,9 @@
+dòng thô    : A002,2026-12-02,"Vở, bút",25000
+split(',')  : ['A002', '2026-12-02', '"Vở', ' bút"', '25000']
+csv.reader  : ['A002', '2026-12-02', 'Vở, bút', '25000']
+tổng theo tháng: {'2026-12': 70000, '2027-01': 30000}
+tháng 12/2026: 70.000 VND
+thang,nhom,ghi_chu,tong_vnd
+2026-12,"Vở, bút","khách nói ""rẻ""",25000
+delimiter=';': {'txn_id': 'A009', 'sold_on': '2026-12-05', 'category': 'Sách; truyện', 'amount_vnd': '15000'}
+ValueError: thiếu cột: ['amount_vnd', 'category', 'sold_on', 'txn_id']

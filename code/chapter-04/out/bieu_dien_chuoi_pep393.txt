@@ -1,0 +1,12 @@
+Loại            max code point  byte/ký tự  getsizeof
+ASCII                      111           1         48
+Latin-1 (é)                233           1         61
+Tiếng Việt                7897           2         86
+Có ạ (U+1EA1)             7841           2         66
+Có emoji                128210           4         92
+
+Chuỗi rỗng tốn: 41 byte (phần đầu PyObject)
+Hai chuỗi ghép lúc chạy là một đối tượng? False
+Sau sys.intern?                            True
+
+join nhanh hơn += khoảng 15 lần (trên máy tác giả)

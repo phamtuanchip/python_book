@@ -1,0 +1,6 @@
+uv.lock phiên bản định dạng 1, requires-python >=3.15
+7 gói từ registry, 35 file, gói thiếu hash: không có
+  numpy>=2.3     -> khóa ở 2.5.5
+  pytest>=9      -> khóa ở 9.2.0
+bản tải đúng  : cài
+bản bị tráo   : TỪ CHỐI (hash không khớp)

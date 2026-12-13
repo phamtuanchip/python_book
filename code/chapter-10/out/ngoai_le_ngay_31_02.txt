@@ -1,0 +1,14 @@
+Bắt đầu nhập cửa hàng 17...
+--- stderr ---
+Traceback (most recent call last):
+  File "code/chapter-10/ngoai_le_ngay_31_02.py", line 27, in <module>
+    print("Tổng tháng 2:", tong_thang(io.StringIO(tao_csv_cua_hang_17())))
+                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "code/chapter-10/ngoai_le_ngay_31_02.py", line 23, in tong_thang
+    return sum(tien for _, tien in doc_giao_dich(nguon))
+                                   ~~~~~~~~~~~~~^^^^^^^
+  File "code/chapter-10/ngoai_le_ngay_31_02.py", line 18, in doc_giao_dich
+    ket_qua.append((date.fromisoformat(row["sold_on"]), int(row["amount_vnd"])))
+                    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+ValueError: day 31 must be in range 1..28 for month 2 in year 2026
+--- exit code: 1 ---

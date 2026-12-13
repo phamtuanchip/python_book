@@ -1,0 +1,19 @@
+test_bao_cao_ch13.py::test_parse_so_tien_hop_le[45000-45000] PASSED
+test_bao_cao_ch13.py::test_parse_so_tien_hop_le[45.000-45000] PASSED
+test_bao_cao_ch13.py::test_parse_so_tien_hop_le[ 1.250.000 -1250000] PASSED
+test_bao_cao_ch13.py::test_parse_so_tien_hop_le[0-0] PASSED
+test_bao_cao_ch13.py::test_parse_so_tien_tu_choi[] PASSED
+test_bao_cao_ch13.py::test_parse_so_tien_tu_choi[45000.00] PASSED
+test_bao_cao_ch13.py::test_parse_so_tien_tu_choi[1250.50] PASSED
+test_bao_cao_ch13.py::test_parse_so_tien_tu_choi[45,5] PASSED
+test_bao_cao_ch13.py::test_parse_so_tien_tu_choi[-100] PASSED
+test_bao_cao_ch13.py::test_parse_so_tien_tu_choi[1e3] PASSED
+test_bao_cao_ch13.py::test_ngay_31_thang_2_bi_tu_choi PASSED
+test_bao_cao_ch13.py::test_tong_thang_12_cua_file_mau PASSED
+test_bao_cao_ch13.py::test_file_tam_qua_fixture_nha_may PASSED
+test_bao_cao_ch13.py::test_don_vi_tu_bien_moi_truong PASSED
+test_bao_cao_ch13.py::test_bien_moi_truong_da_duoc_tra_lai PASSED
+test_bao_cao_ch13.py::test_tong_cac_cua_hang_goi_dung_url PASSED
+test_bao_cao_ch13.py::test_bao_cao_khop_du_lieu_vang PASSED
+17 passed in <thời gian>s
+pytest.main trả về: 0

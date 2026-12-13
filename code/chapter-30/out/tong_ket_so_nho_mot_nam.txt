@@ -1,0 +1,8 @@
+Dòng thô: 5, giao dịch duy nhất: 3
+Danh mục chưa chuẩn hóa: 3 (hai chữ 'Sách' khác byte)
+Danh mục sau NFC: ['Sách', 'Vở, bút']
+  2026-12:  70.000 đồng
+  2027-01:  30.000 đồng
+Idempotent (nhập hai lần cùng kết quả): True
+Tháng 12/2026 đúng 70.000: True
+Bài học float còn nguyên: False | True

@@ -1,0 +1,19 @@
+BANG_GIA = frozendict({'vở 96 trang': 12000, 'bút bi': 5000})
+isinstance(BANG_GIA, dict): False
+isinstance(BANG_GIA, Mapping): True
+Gán phần tử -> TypeError: 'frozendict' object does not support item assignment
+BANG_GIA | {...} -> frozendict 3 mục; bản cũ vẫn 2
+
+frozendict hashable nên làm khóa được:
+   bo_loc_1 == bo_loc_2: True
+   tra cache bằng bo_loc_2: 45.000 đ
+   so với dict thường: True
+
+Nông: giá trị bên trong không bị đóng băng
+   fd = frozendict({'ds': [1, 2, 3]})
+   hash(fd) -> TypeError: unhashable type: 'list'
+
+So với MappingProxyType (chỉ là 'khung nhìn' chỉ đọc):
+   khung_nhin thấy thay đổi: 99000
+   frozendict giữ bản chụp:  12000
+   hash(MappingProxyType) -> TypeError: unhashable type: 'dict'

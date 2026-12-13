@@ -1,0 +1,6 @@
+nhap.py:1:1: SN004 `os` được import nhưng không dùng
+nhap.py:6:26: SN002 giá trị mặc định khả biến dùng chung giữa các lần gọi
+nhap.py:8:9: SN005 `gia_vnd` là tiền: dùng Decimal, không dùng float
+nhap.py:9:5: SN001 bare `except:` nuốt cả KeyboardInterrupt
+nhap.py:11:8: SN003 dùng `is None` thay cho `== None`
+Tìm thấy 5 lỗi.

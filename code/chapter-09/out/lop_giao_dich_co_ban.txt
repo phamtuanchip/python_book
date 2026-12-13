@@ -1,0 +1,10 @@
+dict gõ sai khóa: None
+GiaoDich('A001', 2026-12-01, 'Sách', 45_000 VND)
+tháng của A002: 2026-12
+gọi qua lớp: 2026-12
+kiểu của GiaoDich.thang: function
+kiểu của a1.thang: method
+a1.__dict__ có: ['ma', 'ngay', 'nhom_hang', 'so_tien']
+'don_vi_tien' trong lớp: True
+a1: VND | a2: USD | lớp: VND
+AttributeError: 'GiaoDich' object has no attribute 'so_tienn'

@@ -1,0 +1,16 @@
+1) Vòng lặp đọc khối: không cần 'while True' + 'break'
+   đọc 11 ký tự: 'A001,45000\n'
+   đọc 11 ký tự: 'A002,25000\n'
+   đọc 11 ký tự: 'A003,30000\n'
+
+2) Dùng lại kết quả của regex ngay trong điều kiện
+   A001 -> 45,000 đ
+   bỏ qua dòng không hợp lệ: 'tiêu đề'
+   A003 -> 30,000 đ
+
+3) Comprehension: tính một lần, vừa lọc vừa giữ
+   kết quả: ['vở 96 trang', 'bút bi', 'sgk toán 5']
+   số lần gọi chuan_hoa: 5 (một lần cho mỗi phần tử)
+
+4) Biến walrus trong comprehension rò ra phạm vi bao ngoài
+   lũy kế: [45000, 70000, 100000] | tong sau comprehension = 100000

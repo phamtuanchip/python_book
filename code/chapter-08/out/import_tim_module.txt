@@ -1,0 +1,20 @@
+1) __name__ của script đang chạy: __main__
+   sys.path[0] là thư mục của script: chapter-08
+
+2) import lần đầu chạy code module; lần sau lấy từ cache sys.modules
+   >>> _dem_nap: đang thực thi code cấp module
+   cùng một đối tượng: True
+   >>> _dem_nap: đang thực thi code cấp module
+   sau reload vẫn là đối tượng cũ: True
+
+3) Mỗi module được tìm thấy ở đâu (find_spec không nạp module):
+   sys            -> built-in     loader=BuiltinImporter
+   _dem_nap       -> _dem_nap.py  loader=SourceFileLoader
+   json           -> __init__.py  loader=SourceFileLoader  (package)
+   csv            -> csv.py       loader=SourceFileLoader
+   khong_ton_tai  -> không tìm thấy (import sẽ ném ModuleNotFoundError)
+
+4) Module là một đối tượng bình thường, có namespace riêng:
+   type(_dem_nap): module | _dem_nap.SO_LAN = 1
+   thuộc tính đặc biệt: ['__builtins__', '__doc__', '__file__', '__loader__', '__name__', '__package__']
+   sys.modules có hơn 20 module dù script chỉ import 5: True

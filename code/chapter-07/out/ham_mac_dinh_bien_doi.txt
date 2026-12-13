@@ -1,0 +1,16 @@
+1) Hai lần gọi độc lập lại dùng chung một list:
+   cửa hàng 17: ['dòng 15: số tiền âm']
+   cửa hàng 5:  ['dòng 15: số tiền âm', 'dòng 12: thiếu mã']
+   __defaults__ đang giữ: (['dòng 15: số tiền âm', 'dòng 12: thiếu mã'],)
+
+2) Sửa bằng None:
+   cửa hàng 17: ['dòng 15: số tiền âm']
+   cửa hàng 5:  ['dòng 12: thiếu mã']
+
+3) sentinel (PEP 661): THIEU | kiểu: sentinel
+   ô trống trả về: None
+   mặc định None:  None
+   không mặc định -> KeyError: 'dòng không có cột ghi_chu và không có mặc định'
+
+4) Mặc định được tính lúc def, không phải lúc gọi:
+   f(), f(), f() = 1 1 1 | tang() đã chạy 1 lần

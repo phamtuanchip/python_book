@@ -1,0 +1,11 @@
+tên: sales.csv | stem: sales | suffix: .csv
+thư mục cha: data | tồn tại: True | là file: True
+đường dẫn tương đối từ code/: data/sales.csv
+POSIX: du_lieu/2026/cua_hang_17.csv | Windows: du_lieu\2026\cua_hang_17.csv | đổi đuôi: du_lieu/2026/cua_hang_17.csv.zst
+rglob *.csv: 4 file, ví dụ: hoa_mai/2026-11/cua_hang_03.csv
+glob tháng 12: ['cua_hang_03.csv', 'cua_hang_17.csv']
+khớp mẫu: True
+báo cáo: 2026-12,70000 | file tạm còn? False
+kích thước: 25 byte (25 ký tự, xuống dòng \n)
+thư mục tạm đã xóa: True
+os.fspath trả về str: str

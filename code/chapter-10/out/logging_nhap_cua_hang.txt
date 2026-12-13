@@ -1,0 +1,12 @@
+INFO    sonho.nhap [CH3] đã nhập 1 giao dịch
+ERROR   sonho.nhap [CH17] dòng 3: ngày '2026-02-31' không hợp lệ
+Traceback (most recent call last):
+  File "code/chapter-10/logging_nhap_cua_hang.py", line 39, in nhap_cua_hang
+    date.fromisoformat(ngay)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+ValueError: day 31 must be in range 1..28 for month 2 in year 2026
+WARNING sonho.nhap [CH21] file rỗng, bỏ qua
+INFO    sonho.nhap [CH--] xong: 2/3 cửa hàng, lỗi: [17]
+  (Dat.__str__ bị gọi)
+INFO    sonho.nhap [CH--] có in nên định dạng: dat
+logger cha của sonho.nhap: sonho | hiệu lực: DEBUG

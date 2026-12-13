@@ -1,0 +1,9 @@
+repr: 45.000 đ | TienVND(45000) | [    25.000 đ]
+sum(): 100.000 đ | 3 * TienVND(12000) = 36.000 đ
+max/sorted: 45.000 đ ['25.000 đ', '30.000 đ', '45.000 đ']
+<= nhờ total_ordering: True
+set loại trùng: 2
+bool(TienVND(0)): False
+TienVND(5) == 5: False (NotImplemented -> Python thử phía kia -> False)
+TienVND + int: unsupported operand type(s) for +: 'TienVND' and 'int'
+TienVND < int: '<' not supported between instances of 'TienVND' and 'int'

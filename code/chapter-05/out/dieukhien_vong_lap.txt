@@ -1,0 +1,26 @@
+1) enumerate + zip: đánh số dòng từ 1
+   dòng 1: SGK-01   x12
+   dòng 2: VO-96    x40
+   dòng 3: BUT-BI   x25
+   dòng 4: VO-96    x3
+   dòng 5: THUOC-K  x7
+
+2) continue để bỏ qua, break để dừng sớm
+   cộng SGK-01
+   cộng VO-96
+   cộng BUT-BI
+   bỏ qua VO-96 (chỉ 3 cái)
+   gặp THUOC-K: dừng (thước kẻ tính ở báo cáo khác)
+
+3) for ... else: tìm mã trùng đầu tiên
+   trùng: VO-96
+   không có mã trùng
+
+4) while: trả góp đến khi hết nợ
+   tháng 1: trả 400,000 đ, còn 850,000 đ
+   tháng 2: trả 400,000 đ, còn 450,000 đ
+   tháng 3: trả 400,000 đ, còn 50,000 đ
+   tháng 4: trả 50,000 đ, còn 0 đ
+
+5) zip(strict=True) bắt lỗi hai danh sách lệch độ dài
+   ValueError: zip() argument 2 is shorter than argument 1

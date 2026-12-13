@@ -1,0 +1,12 @@
+Hiển thị       : Sách | Sách
+Bằng nhau (==) : False
+len            : 4 vs 5
+   U+0053 LATIN CAPITAL LETTER S
+   U+0061 LATIN SMALL LETTER A
+   U+0301 COMBINING ACUTE ACCENT
+   U+0063 LATIN SMALL LETTER C
+   U+0068 LATIN SMALL LETTER H
+Gộp thô        : 3 mặt hàng
+Gộp chuẩn hóa  : {'sách': 85000}
+NFC: 9 điểm mã, đã chuẩn NFC? True
+NFD: 12 điểm mã, đã chuẩn NFD? True

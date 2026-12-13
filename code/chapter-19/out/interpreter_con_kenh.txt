@@ -1,0 +1,8 @@
+số interpreter đang có: 2
+checksum từ interpreter con: 5011352
+tính ở interpreter chính   : 5011352
+DEM ở interpreter chính vẫn là: 0
+nhận qua Queue: ('CH17', 4812, 3.5)
+list có shareable? False | tuple số? True
+ExecutionFailed: ValueError - ngày 31/02 ở dòng 4812
+sau close, số interpreter: 1

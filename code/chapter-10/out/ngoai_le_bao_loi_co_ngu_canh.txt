@@ -1,0 +1,25 @@
+-- nhập cua_hang_17.csv
+Lỗi: cua_hang_17.csv, dòng 4.812: ngày '2026-02-31' không tồn tại
+  nguyên nhân gốc: ValueError('day 31 must be in range 1..28 for month 2 in year 2026')
+  ghi chú: ['Gợi ý: kiểm tra cột sold_on trong file gốc của cửa hàng.']
+-- xong cua_hang_17.csv
+Tổng: None
+-- nhập cua_hang_17_da_sua.csv
+  đọc được 4.811 giao dịch
+-- xong cua_hang_17_da_sua.csv
+Tổng: 491276000
+Traceback (most recent call last):
+  File "code/chapter-10/ngoai_le_bao_loi_co_ngu_canh.py", line 28, in doc_giao_dich
+    ngay = date.fromisoformat(row["sold_on"])
+ValueError: day 31 must be in range 1..28 for month 2 in year 2026
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "code/chapter-10/ngoai_le_bao_loi_co_ngu_canh.py", line 58, in <module>
+    doc_giao_dich(io.StringIO(tao_csv_cua_hang_17()), "cua_hang_17.csv")
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "code/chapter-10/ngoai_le_bao_loi_co_ngu_canh.py", line 30, in doc_giao_dich
+    raise DongKhongHopLe(tep, reader.line_num, f"ngày {row['sold_on']!r} không tồn tại") from exc
+DongKhongHopLe: cua_hang_17.csv, dòng 4.812: ngày '2026-02-31' không tồn tại
+Lượt nhập: 2026-06-03, người chạy: Lan

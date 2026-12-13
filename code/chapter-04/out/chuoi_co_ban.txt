@@ -1,0 +1,12 @@
+'A002 ; Vở, bút ; 25000 ; Cửa hàng 17'
+Độ dài (số ký tự): 36
+Ký tự đầu/cuối   : A 7
+Cắt lát [0:4]     : A002 | đảo ngược mã: 200A
+Các trường        : ['A002', 'Vở, bút', '25000', 'Cửa hàng 17']
+Chứa 'bút'?       : True | vị trí: 4
+Viết hoa          : VỞ, BÚT | title(): Cửa Hàng 17
+Thay thế          : Vở & bút
+Số hợp lệ?        : True -> 70000
+Ghép bằng join    : A002 | Vở, bút | 25000 | Cửa hàng 17
+removeprefix      : 017
+Không sửa tại chỗ : 'str' object does not support item assignment

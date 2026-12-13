@@ -1,0 +1,5 @@
+Lấy được 37/38 cửa hàng; quá hạn: ['CH17']
+Tổng doanh thu đã lấy: 759,387,000 đ (khớp kiểm tra: True)
+Tuần tự cũng ra cùng kết quả: True
+Số yêu cầu đồng thời cao nhất phía client: 8
+Song song nhanh hơn tuần tự ít nhất 2 lần: True

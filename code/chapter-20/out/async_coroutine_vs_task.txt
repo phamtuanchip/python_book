@@ -1,0 +1,13 @@
+Gọi hàm async trả về: coroutine
+Đã chạy dòng nào chưa? False
+Trạng thái coroutine: CORO_CREATED
+Tuần tự  : ['bắt đầu CH01', 'xong CH01', 'bắt đầu CH02', 'xong CH02', 'bắt đầu CH03', 'xong CH03']
+Kết quả theo thứ tự task: [1000000, 2000000, 3000000]
+Đồng thời: ['bắt đầu CH01', 'bắt đầu CH02', 'bắt đầu CH03', 'xong CH03', 'xong CH02', 'xong CH01']
+Tuần tự ≈ tổng các lần chờ (>= 0,30 s): True
+Đồng thời ≈ lần chờ dài nhất (< 0,25 s): True
+--- Bên dưới ---
+Opcode then chốt của `await`: ['RETURN_GENERATOR', 'GET_AWAITABLE', 'SEND', 'YIELD_VALUE', 'END_SEND', 'CLEANUP_THROW']
+Giá trị trả về nằm trong StopIteration.value: 1
+Bộ nhớ Python mỗi task đang chờ: khoảng 1100 byte
+Dưới 2 KB/task: True

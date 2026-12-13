@@ -1,0 +1,6 @@
+>>  1 |     if tong_vnd >= 500_000:
+!!  2 |         return 0
+>>  3 |     if noi_thanh:
+>>  4 |         return 15_000
+!!  5 |     return 30_000
+Phủ 3/5 dòng thân hàm; callback chỉ chạy 3 lần cho 1.000 lần gọi

@@ -1,0 +1,8 @@
+Doanh thu toàn chuỗi theo tháng:
+   9/2026   16.290,2 tr
+  10/2026   12.076,3 tr
+  11/2026   11.809,7 tr
+  12/2026   13.838,2 tr
+Top 5 cửa hàng tháng 12: [('HM23', '529,8 tr'), ('HM26', '522,3 tr'), ('HM09', '517,8 tr'), ('HM04', '511,6 tr'), ('HM05', '501,7 tr')]
+Tăng mạnh nhất 11→12: HM23 +25,3%; yếu nhất: HM17 -10,0%
+groupby trên dữ liệu chưa sắp theo cửa hàng: 4636 nhóm (sai); đã sắp: 38 nhóm

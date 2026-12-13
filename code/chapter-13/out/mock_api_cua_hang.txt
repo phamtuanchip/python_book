@@ -1,0 +1,9 @@
+1. 135000
+   số lần gọi: 3
+   các lời gọi: call('/stores/1/revenue'), call('/stores/2/revenue'), call('/stores/3/revenue')
+2. bắt được: cửa hàng 17 không trả lời
+3. gọi tên sai trên Mock trơn: Mock
+4. AttributeError: Mock object has no attribute 'get_jsn'
+4. TypeError: missing a required argument: 'url'
+5. BÁO CÁO DOANH THU — lập ngày 01/09/2026
+   sau with, _hom_nay là hàm thật: True

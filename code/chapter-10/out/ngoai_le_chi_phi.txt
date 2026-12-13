@@ -1,0 +1,13 @@
+có SETUP_FINALLY trong bytecode? False
+ExceptionTable:
+  L1 to L2 -> L3 [0]
+  L3 to L4 -> L6 [1] lasti
+co_exceptiontable: 12 byte
+đường không lỗi: ['RESUME', 'NOP', 'LOAD_GLOBAL', 'LOAD_FAST_BORROW', 'CALL', 'RETURN_VALUE']
+hàm không try  : ['RESUME', 'LOAD_GLOBAL', 'LOAD_FAST_BORROW', 'CALL', 'RETURN_VALUE']
+try khi không lỗi chênh dưới 30%: True
+raise + bắt chậm hơn kiểm tra trước ít nhất 3 lần: True
+exc còn tồn tại sau except? False
+dữ liệu còn sống khi còn giữ ngoại lệ? True
+dữ liệu còn sống sau khi bỏ traceback? False
+sys.exception() ngoài except: None
